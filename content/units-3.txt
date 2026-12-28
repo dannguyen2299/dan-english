@@ -1,0 +1,130 @@
+# B1 | Giao tiếp
+agree|v|🤝|đồng ý|I agree with your idea.|Tôi đồng ý với ý kiến của bạn.
+argue|v|🗣️|tranh cãi|They argue about money.|Họ cãi nhau về tiền bạc.
+explain|v|👩‍🏫|giải thích|Can you explain this again?|Bạn giải thích lại được không?
+promise|v|🤞|hứa|I promise to call you tonight.|Tôi hứa sẽ gọi cho bạn tối nay.
+apologize|v|🙇|xin lỗi|I want to apologize for yesterday.|Tôi muốn xin lỗi về chuyện hôm qua.
+complain|v|😤|phàn nàn|He likes to complain about everything.|Anh ấy hay phàn nàn về mọi thứ.
+suggest|v|💡|gợi ý, đề xuất|I suggest we leave early.|Tôi đề nghị chúng ta đi sớm.
+interrupt|v|✋|ngắt lời|Sorry to interrupt your meeting.|Xin lỗi vì làm gián đoạn cuộc họp.
+whisper|v|🤫|thì thầm|Why do you whisper?|Sao bạn lại thì thầm?
+rumor|n|👂|tin đồn|That is only a rumor.|Đó chỉ là tin đồn.
+conversation|n|💬|cuộc trò chuyện|We had a long conversation.|Chúng tôi đã nói chuyện rất lâu.
+message|n|✉️|tin nhắn|I got your message this morning.|Sáng nay tôi nhận được tin nhắn của bạn.
+# B1 | Tính cách
+honest|adj|😇|trung thực|He gave me an honest answer.|Anh ấy cho tôi một câu trả lời thật lòng.
+lazy|adj|🦥|lười biếng|I feel lazy on Sundays.|Tôi thấy lười vào Chủ nhật.
+brave|adj|🦁|dũng cảm|The brave girl saved her friend.|Cô bé dũng cảm đã cứu bạn mình.
+generous|adj|💝|hào phóng|Our neighbor is very generous.|Hàng xóm của chúng tôi rất hào phóng.
+patient|adj|🧘|kiên nhẫn|Be patient with your children.|Hãy kiên nhẫn với con bạn.
+curious|adj|🧐|tò mò|Children are naturally curious.|Trẻ con vốn tò mò.
+stubborn|adj|🐐|bướng bỉnh|My son is as stubborn as me.|Con trai tôi bướng y như tôi.
+clever|adj|🦊|thông minh, lanh lợi|That was a clever solution.|Đó là một giải pháp thông minh.
+confident|adj|😎|tự tin|She sounds confident on the phone.|Cô ấy nghe tự tin qua điện thoại.
+polite|adj|🎩|lịch sự|The staff are polite and helpful.|Nhân viên lịch sự và nhiệt tình.
+jealous|adj|😒|ghen tị|He is jealous of his brother.|Anh ấy ghen tị với anh trai.
+funny|adj|🤡|hài hước|She told a funny story.|Cô ấy kể một câu chuyện hài.
+# B1 | Môi trường
+pollution|n|🏭|sự ô nhiễm|Air pollution is a serious problem.|Ô nhiễm không khí là vấn đề nghiêm trọng.
+recycle|v|♻️|tái chế|We recycle paper and glass.|Chúng tôi tái chế giấy và thủy tinh.
+forest|n|🌲|khu rừng|The forest is home to many animals.|Khu rừng là nhà của nhiều loài vật.
+flood|n|🏘️|lũ lụt|The flood destroyed many homes.|Trận lũ phá hủy nhiều ngôi nhà.
+climate|n|🌐|khí hậu|The climate is changing quickly.|Khí hậu đang thay đổi nhanh.
+energy|n|⚡|năng lượng|Solar energy is getting cheaper.|Năng lượng mặt trời ngày càng rẻ.
+waste|v|🚯|lãng phí|Don't waste your time.|Đừng lãng phí thời gian.
+earthquake|n|🏚️|động đất|The earthquake woke everyone up.|Trận động đất làm mọi người tỉnh giấc.
+protect|v|🛡️|bảo vệ|We must protect the ocean.|Chúng ta phải bảo vệ đại dương.
+wildlife|n|🦌|động vật hoang dã|This park is full of wildlife.|Công viên này có rất nhiều động vật hoang dã.
+fuel|n|⛽|nhiên liệu|The car is low on fuel.|Xe sắp hết nhiên liệu.
+plastic|n|🥤|nhựa|Fish are eating our plastic.|Cá đang ăn nhựa của chúng ta.
+# B1 | Mục tiêu và thành công
+goal|n|🥅|mục tiêu|My goal is to speak English.|Mục tiêu của tôi là nói được tiếng Anh.
+achieve|v|🏆|đạt được|You can achieve your dream.|Bạn có thể đạt được ước mơ.
+success|n|🎖️|thành công|Success takes a lot of time.|Thành công cần nhiều thời gian.
+failure|n|📉|thất bại|Every failure teaches you something.|Mỗi thất bại dạy bạn điều gì đó.
+improve|v|📈|cải thiện|I want to improve my English.|Tôi muốn cải thiện tiếng Anh.
+challenge|n|🧗|thử thách|This job is a real challenge.|Công việc này là một thử thách thật sự.
+effort|n|💦|nỗ lực|Learning takes time and effort.|Việc học cần thời gian và nỗ lực.
+opportunity|n|🚪|cơ hội|This is a great opportunity.|Đây là một cơ hội tuyệt vời.
+decision|n|🔀|quyết định|It was a difficult decision.|Đó là một quyết định khó khăn.
+experience|n|🎓|kinh nghiệm|She has ten years of experience.|Cô ấy có mười năm kinh nghiệm.
+habit|n|🔁|thói quen|Reading is a good habit.|Đọc sách là thói quen tốt.
+celebrate|v|🥳|ăn mừng|Let's celebrate your new job.|Cùng ăn mừng công việc mới của bạn nào.
+# B1 | Công nghệ hằng ngày
+screen|n|🖥️|màn hình|The screen is too bright.|Màn hình sáng quá.
+keyboard|n|⌨️|bàn phím|I spilled coffee on my keyboard.|Tôi làm đổ cà phê lên bàn phím.
+battery|n|🔋|pin|My phone battery is dead.|Điện thoại tôi hết pin.
+password|n|🔐|mật khẩu|Never share your password.|Đừng bao giờ chia sẻ mật khẩu.
+download|v|⬇️|tải xuống|You can download the file here.|Bạn có thể tải tệp ở đây.
+search|v|🔍|tìm kiếm|I will search for the answer.|Tôi sẽ tìm câu trả lời.
+satellite|n|🛰️|vệ tinh|The satellite sends weather data.|Vệ tinh gửi dữ liệu thời tiết.
+robot|n|🤖|người máy|The robot cleans the floor.|Con rô-bốt lau sàn nhà.
+charge|v|🔌|sạc điện|I need to charge my phone.|Tôi cần sạc điện thoại.
+printer|n|🖨️|máy in|The printer is out of paper.|Máy in hết giấy.
+signal|n|📶|tín hiệu, sóng|There is no signal here.|Ở đây không có sóng.
+microphone|n|🎙️|cái micro|Your microphone is still muted.|Micro của bạn vẫn đang tắt.
+# B1 | Cuộc sống và xã hội
+law|n|📜|luật pháp|The new law starts in January.|Luật mới có hiệu lực từ tháng Một.
+vote|v|🗳️|bỏ phiếu|You can vote at eighteen.|Bạn được bỏ phiếu khi đủ mười tám tuổi.
+crime|n|🚔|tội phạm|Crime is falling in this city.|Tội phạm trong thành phố đang giảm.
+newspaper|n|📰|tờ báo|My father still reads a newspaper.|Bố tôi vẫn đọc báo giấy.
+peace|n|🕊️|hòa bình|Everyone wants to live in peace.|Ai cũng muốn sống trong hòa bình.
+population|n|👥|dân số|The population is growing fast.|Dân số đang tăng nhanh.
+volunteer|n|🙋|tình nguyện viên|I work as a volunteer on weekends.|Cuối tuần tôi làm tình nguyện viên.
+neighbor|n|🏡|hàng xóm|My neighbor has three dogs.|Hàng xóm của tôi có ba con chó.
+tradition|n|🏮|truyền thống|This tradition is very old.|Truyền thống này có từ rất lâu.
+culture|n|🎭|văn hóa|I love learning about your culture.|Tôi thích tìm hiểu văn hóa của bạn.
+marry|v|👰|kết hôn|They will marry next spring.|Họ sẽ cưới vào mùa xuân tới.
+government|n|🏛️|chính phủ|The government built a new school.|Chính phủ xây một ngôi trường mới.
+# Công việc | Văn phòng
+meeting|n|👥|cuộc họp|The meeting starts in five minutes.|Cuộc họp bắt đầu sau năm phút.
+deadline|n|⏰|hạn chót|We missed the deadline.|Chúng tôi đã trễ hạn.
+schedule|n|🗓️|lịch trình|Let me check my schedule.|Để tôi kiểm tra lịch của mình.
+salary|n|💵|tiền lương|The salary is paid monthly.|Lương được trả hằng tháng.
+colleague|n|🧑‍💼|đồng nghiệp|My colleague will help you.|Đồng nghiệp của tôi sẽ giúp bạn.
+customer|n|🙋|khách hàng|The customer is waiting outside.|Khách hàng đang đợi bên ngoài.
+contract|n|📄|hợp đồng|Please sign the contract today.|Vui lòng ký hợp đồng trong hôm nay.
+interview|n|🎤|buổi phỏng vấn|My interview went really well.|Buổi phỏng vấn của tôi rất suôn sẻ.
+report|n|📊|báo cáo|I will send the report tonight.|Tôi sẽ gửi báo cáo tối nay.
+budget|n|🧮|ngân sách|We have a limited budget.|Chúng tôi có ngân sách hạn chế.
+promotion|n|🪜|sự thăng chức|She got a promotion last month.|Cô ấy được thăng chức tháng trước.
+attach|v|📎|đính kèm|Please attach the file.|Vui lòng đính kèm tệp.
+# Công việc | Lập trình
+bug|n|🐛|lỗi phần mềm|I found a bug in production.|Tôi tìm thấy một lỗi trên production.
+deploy|v|🚀|triển khai|We deploy every Thursday.|Chúng tôi triển khai vào mỗi thứ Năm.
+database|n|🗄️|cơ sở dữ liệu|The database is running slowly.|Cơ sở dữ liệu đang chạy chậm.
+server|n|🖥️|máy chủ|The server went down last night.|Máy chủ bị sập tối qua.
+feature|n|🧩|tính năng|This feature is almost ready.|Tính năng này gần xong rồi.
+backup|n|💾|bản sao lưu|Make a backup before you start.|Hãy tạo bản sao lưu trước khi bắt đầu.
+branch|n|🌿|nhánh|Create a new branch first.|Hãy tạo một nhánh mới trước.
+request|n|📨|yêu cầu|The request timed out again.|Yêu cầu lại bị quá thời gian chờ.
+queue|n|🚶|hàng đợi|The job is still in the queue.|Tác vụ vẫn đang trong hàng đợi.
+latency|n|⏱️|độ trễ|The new cache reduced latency.|Bộ nhớ đệm mới đã giảm độ trễ.
+log|n|📋|nhật ký hệ thống|Check the log for errors.|Kiểm tra nhật ký xem có lỗi không.
+merge|v|🔀|gộp, hợp nhất|I will merge it after lunch.|Tôi sẽ gộp nó sau bữa trưa.
+# Công việc | Họp với khách hàng
+clarify|v|🔎|làm rõ|Could you clarify the second point?|Bạn làm rõ điểm thứ hai được không?
+confirm|v|✅|xác nhận|Please confirm by email.|Vui lòng xác nhận qua email.
+postpone|v|⏸️|hoãn lại|We had to postpone the launch.|Chúng tôi phải hoãn ngày ra mắt.
+priority|n|🥇|ưu tiên|Security is our top priority.|Bảo mật là ưu tiên hàng đầu của chúng tôi.
+estimate|n|🧮|ước tính|This is only a rough estimate.|Đây chỉ là ước tính sơ bộ.
+feedback|n|💬|phản hồi|Thank you for your feedback.|Cảm ơn phản hồi của bạn.
+issue|n|⚠️|vấn đề, sự cố|We are looking into the issue.|Chúng tôi đang xem xét sự cố.
+solution|n|🗝️|giải pháp|We found a simple solution.|Chúng tôi tìm được một giải pháp đơn giản.
+requirement|n|📋|yêu cầu nghiệp vụ|The requirement has changed again.|Yêu cầu nghiệp vụ lại thay đổi.
+deliver|v|🚚|giao, bàn giao|We can deliver it next week.|Chúng tôi có thể bàn giao vào tuần tới.
+progress|n|📈|tiến độ|We are making good progress.|Chúng tôi đang tiến triển tốt.
+approve|v|👍|phê duyệt|Who can approve this change?|Ai có thể duyệt thay đổi này?
+# Công việc | Trao đổi hằng ngày trong nhóm
+available|adj|🟢|rảnh, sẵn sàng|Are you available this afternoon?|Chiều nay bạn có rảnh không?
+blocked|adj|🚧|bị vướng, bị chặn|I am blocked by the login issue.|Tôi đang vướng lỗi đăng nhập.
+review|v|👀|xem xét, đánh giá|Can you review my code?|Bạn xem giúp code của tôi được không?
+fix|v|🔧|sửa|I will fix it today.|Tôi sẽ sửa nó hôm nay.
+test|v|🧪|kiểm thử|Please test it on your phone.|Hãy thử nó trên điện thoại của bạn.
+release|n|📦|bản phát hành|The next release is on Monday.|Bản phát hành tiếp theo vào thứ Hai.
+delay|n|🐢|sự chậm trễ|Sorry for the delay.|Xin lỗi vì sự chậm trễ.
+urgent|adj|🚨|khẩn cấp|This request is not urgent.|Yêu cầu này không gấp.
+task|n|☑️|công việc, nhiệm vụ|I finished the task yesterday.|Tôi xong việc đó hôm qua.
+team|n|🧑‍🤝‍🧑|đội, nhóm|Our team has six people.|Nhóm của chúng tôi có sáu người.
+document|n|📃|tài liệu|I shared the document with you.|Tôi đã chia sẻ tài liệu với bạn.
+remind|v|🔔|nhắc nhở|Please remind me tomorrow.|Mai nhắc tôi nhé.

@@ -1,0 +1,191 @@
+include|v||bao gồm|Does the price include breakfast?|Giá đã bao gồm bữa sáng chưa?|Please include your address.|Vui lòng ghi cả địa chỉ.
+position|n||vị trí|What is your position in the team?|Vị trí của bạn trong đội là gì?|Sit in a comfortable position.|Ngồi ở tư thế thoải mái.
+soon|adv|🔜|sớm, chẳng bao lâu|See you soon.|Hẹn sớm gặp lại.|The bus will come soon.|Xe buýt sắp tới.
+office|n|🏢|văn phòng|My office is on the third floor.|Văn phòng tôi ở tầng ba.|He is not in the office today.|Hôm nay anh ấy không ở văn phòng.
+possible|adj||có thể, khả thi|Is it possible to pay online?|Có thể trả tiền trên mạng không?|Come as early as possible.|Đến sớm nhất có thể.
+sign|n|🪧|biển báo, dấu hiệu|The sign says no parking.|Biển báo ghi cấm đỗ xe.|This is a good sign.|Đây là dấu hiệu tốt.
+face|n|🙂|khuôn mặt|Wash your face.|Rửa mặt đi.|She has a kind face.|Cô ấy có gương mặt hiền.
+draw|v|✏️|vẽ|I like to draw animals.|Tôi thích vẽ con vật.|Can you draw a map for me?|Bạn vẽ bản đồ cho tôi được không?
+low|adj|📉|thấp|The table is too low.|Cái bàn thấp quá.|Prices are low this week.|Tuần này giá thấp.
+although|conj||mặc dù (trang trọng)|Although it was late, he kept working.|Mặc dù đã muộn, anh ấy vẫn làm.|I bought it, although it was expensive.|Tôi mua nó dù nó đắt.
+present|n|🎁|hiện tại, quà|I got a present from my aunt.|Tôi nhận được quà từ dì.|Live in the present.|Hãy sống cho hiện tại.
+amount|n||số lượng|A small amount is enough.|Một lượng nhỏ là đủ.|What is the total amount?|Tổng số tiền là bao nhiêu?
+game|n|🎮|trò chơi|This game is fun.|Trò này vui.|We won the game.|Chúng tôi thắng trận.
+lovely|adj||đáng yêu, dễ thương|What a lovely baby!|Em bé đáng yêu quá!|We had a lovely evening.|Chúng tôi có một buổi tối dễ chịu.
+choice|n||sự lựa chọn|You have no choice.|Bạn không có lựa chọn nào.|That was a good choice.|Đó là một lựa chọn tốt.
+ready|adj||sẵn sàng|Are you ready to go?|Bạn sẵn sàng đi chưa?|Lunch is ready.|Bữa trưa xong rồi.
+food|n|🍲|thức ăn|The food here is cheap.|Đồ ăn ở đây rẻ.|I love Vietnamese food.|Tôi mê món Việt Nam.
+die|v||chết|Plants die without water.|Cây chết nếu không có nước.|I don't want my dog to die.|Tôi không muốn chó của tôi chết.
+health|n|❤️‍🩹|sức khỏe|Health is more important than money.|Sức khỏe quan trọng hơn tiền.|Smoking is bad for your health.|Hút thuốc hại sức khỏe.
+color|n|🎨|màu sắc|What color is your car?|Xe bạn màu gì?|Blue is my favorite color.|Xanh dương là màu tôi thích nhất.
+community|n||cộng đồng|We help people in our community.|Chúng tôi giúp người trong cộng đồng.|It is a small community.|Đó là một cộng đồng nhỏ.
+mathematics|n|➗|toán học|He teaches mathematics.|Anh ấy dạy toán.|Mathematics was my best subject.|Toán là môn tôi giỏi nhất.
+miss|v||nhớ (ai), lỡ|I miss my family.|Tôi nhớ gia đình.|Hurry or you will miss the train.|Nhanh lên kẻo lỡ tàu.
+address|n|🏠|địa chỉ|What is your address?|Địa chỉ của bạn là gì?|Write the address on the box.|Viết địa chỉ lên hộp.
+town|n|🏘️|thị trấn|I grew up in a small town.|Tôi lớn lên ở một thị trấn nhỏ.|The town has one hospital.|Thị trấn có một bệnh viện.
+win|v|🏆|chiến thắng|I hope we win.|Tôi mong ta thắng.|They win every year.|Năm nào họ cũng thắng.
+raise|v||nâng lên, nuôi dạy|Raise your glass.|Nâng ly lên.|It is hard to raise three children.|Nuôi ba đứa con thật vất vả.
+discuss|v||thảo luận|Let's discuss it tomorrow.|Mai ta bàn chuyện đó nhé.|We need to discuss the price.|Ta cần bàn về giá.
+pull|v||kéo|Pull the door to open it.|Kéo cửa để mở.|Don't pull my hair.|Đừng kéo tóc tôi.
+box|n|📦|cái hộp|What is in the box?|Trong hộp có gì?|Put your toys in the box.|Cất đồ chơi vào hộp đi.
+dear|adj||thân mến|Dear Mai, how are you?|Mai thân mến, bạn khỏe không?|She is a dear friend.|Cô ấy là một người bạn thân thương.
+consider|v||cân nhắc, xem xét|Please consider my offer.|Hãy cân nhắc đề nghị của tôi.|I consider him a friend.|Tôi coi anh ấy là bạn.
+rest|v|🛌|nghỉ ngơi|You should rest now.|Bạn nên nghỉ bây giờ.|Let's rest under this tree.|Nghỉ dưới cây này đi.
+increase|v|📈|tăng lên|They will increase the price.|Họ sẽ tăng giá.|Sales increase every winter.|Doanh số tăng vào mỗi mùa đông.
+nobody|pron||không ai|Nobody is at home.|Không có ai ở nhà.|Nobody told me about it.|Không ai nói với tôi chuyện đó.
+computer|n|💻|máy tính|My computer is broken.|Máy tính tôi bị hỏng.|She works on a computer all day.|Cô ấy làm việc trên máy tính cả ngày.
+fun|n|🎢|niềm vui|We had fun at the beach.|Chúng tôi chơi vui ở bãi biển.|Learning can be fun.|Học cũng có thể vui.
+depend|v||phụ thuộc|Many families depend on farming.|Nhiều gia đình sống nhờ nghề nông.|You can depend on me.|Bạn có thể tin cậy tôi.
+particularly|adv||đặc biệt là, nhất là|I particularly like the red one.|Tôi đặc biệt thích cái màu đỏ.|It is not particularly cold.|Trời không lạnh lắm.
+study|v|📖|học tập, nghiên cứu|I study at night.|Tôi học vào buổi tối.|They study birds in the forest.|Họ nghiên cứu chim trong rừng.
+tonight|adv||tối nay|What are we eating tonight?|Tối nay ăn gì?|Tonight I will sleep early.|Tối nay tôi sẽ ngủ sớm.
+everyone|pron||mọi người, ai cũng|Everyone is here.|Mọi người có mặt đủ rồi.|Hello, everyone!|Chào mọi người!
+afternoon|n||buổi chiều|I take a nap in the afternoon.|Buổi chiều tôi chợp mắt một lát.|Good afternoon, teacher.|Em chào cô buổi chiều ạ.
+notice|v||để ý thấy|Did you notice her new hair?|Bạn có để ý mái tóc mới của cô ấy không?|I didn't notice the time.|Tôi không để ý giờ giấc.
+chance|n|🎲|cơ may, dịp|Give me one more chance.|Cho tôi thêm một cơ hội.|There is a chance of rain.|Có khả năng mưa.
+standard|n||tiêu chuẩn|The hotel has a high standard.|Khách sạn có tiêu chuẩn cao.|This is below our standard.|Cái này dưới tiêu chuẩn của chúng tôi.
+especially|adv||đặc biệt, nhất là|I love fruit, especially mangoes.|Tôi mê trái cây, nhất là xoài.|It is especially hot today.|Hôm nay đặc biệt nóng.
+middle|n||ở giữa, khoảng giữa|He stood in the middle of the road.|Anh ấy đứng giữa đường.|I woke up in the middle of the night.|Tôi tỉnh giấc lúc nửa đêm.
+press|v||nhấn, ấn|Press this button to start.|Nhấn nút này để bắt đầu.|Don't press too hard.|Đừng ấn mạnh quá.
+city|n|🏙️|thành phố|This city never sleeps.|Thành phố này không bao giờ ngủ.|I work in the city.|Tôi làm việc trong thành phố.
+realize|v||nhận ra|I didn't realize it was so late.|Tôi không nhận ra đã muộn thế.|When did you realize the mistake?|Bạn nhận ra lỗi khi nào?
+score|n|💯|điểm số, tỉ số|What is the score?|Tỉ số bao nhiêu?|I got a high score on the test.|Tôi được điểm cao trong bài kiểm tra.
+weekend|n||cuối tuần|Have a nice weekend!|Cuối tuần vui vẻ!|What did you do last weekend?|Cuối tuần trước bạn làm gì?
+lead|v||dẫn dắt, dẫn đến|She will lead the team.|Cô ấy sẽ dẫn dắt nhóm.|All roads lead to Rome.|Mọi con đường đều dẫn đến Rome.
+result|n||kết quả|I am waiting for the result.|Tôi đang chờ kết quả.|The result was a surprise.|Kết quả thật bất ngờ.
+fit|v||vừa vặn|These shoes don't fit me.|Đôi giày này không vừa tôi.|It will not fit in the car.|Nó không vừa trong xe đâu.
+staff|n||nhân viên|The staff are very friendly.|Nhân viên rất thân thiện.|We need more staff.|Chúng tôi cần thêm nhân viên.
+control|v|🎛️|kiểm soát, điều khiển|I cannot control my dog.|Tôi không kiểm soát được con chó.|You can control it by phone.|Bạn có thể điều khiển nó bằng điện thoại.
+definitely|adv||dứt khoát, nhất định|I will definitely come.|Tôi nhất định sẽ đến.|This is definitely my bag.|Đây dứt khoát là túi của tôi.
+further|adv||xa hơn, thêm nữa|I cannot walk any further.|Tôi không đi xa thêm được nữa.|Let's not talk about it further.|Đừng nói thêm về nó nữa.
+straight|adv|⬆️|thẳng|Go straight for two blocks.|Đi thẳng qua hai dãy nhà.|Come straight home after school.|Tan học thì về thẳng nhà.
+free|adj|🆓|miễn phí, tự do|The first lesson is free.|Bài đầu tiên miễn phí.|Are you free this evening?|Tối nay bạn rảnh không?
+develop|v||phát triển|We develop mobile apps.|Chúng tôi phát triển ứng dụng di động.|Children develop at different speeds.|Trẻ phát triển với tốc độ khác nhau.
+college|n||trường cao đẳng, đại học|My son goes to college next year.|Năm sau con trai tôi vào đại học.|We met in college.|Chúng tôi gặp nhau hồi đại học.
+near|prep||gần|I live near the station.|Tôi sống gần nhà ga.|Don't stand near the fire.|Đừng đứng gần lửa.
+bear|n|🐻|con gấu|The bear is catching fish.|Con gấu đang bắt cá.|We saw a bear at the zoo.|Chúng tôi thấy gấu ở sở thú.
+offer|v||đề nghị, mời|Can I offer you a drink?|Tôi mời bạn uống gì nhé?|They offer free delivery.|Họ giao hàng miễn phí.
+date|n|📅|ngày tháng, buổi hẹn|What is the date today?|Hôm nay ngày bao nhiêu?|They went on a date last night.|Tối qua họ đi hẹn hò.
+grade|n||điểm, lớp|She is in the fifth grade.|Cô bé học lớp năm.|I got a good grade in English.|Tôi được điểm tốt môn tiếng Anh.
+toward|prep||về phía|He walked toward me.|Anh ấy đi về phía tôi.|The road runs toward the sea.|Con đường chạy về phía biển.
+war|n|⚔️|chiến tranh|My grandfather fought in the war.|Ông tôi từng ra trận.|Nobody wants war.|Không ai muốn chiến tranh.
+throw|v|🤾|ném|Throw the ball to me.|Ném bóng cho tôi.|Don't throw your trash here.|Đừng vứt rác ở đây.
+major|adj||lớn, chủ yếu|Traffic is a major problem.|Giao thông là vấn đề lớn.|It is a major city in Asia.|Đó là thành phố lớn ở châu Á.
+rate|n||tỉ lệ, mức|The birth rate is falling.|Tỉ lệ sinh đang giảm.|What is the exchange rate?|Tỉ giá là bao nhiêu?
+individual|adj||cá nhân, riêng lẻ|Each student gets individual help.|Mỗi học sinh được giúp riêng.|We sell them in individual boxes.|Chúng tôi bán chúng theo hộp lẻ.
+music|n|🎵|âm nhạc|What music do you like?|Bạn thích nhạc gì?|The music is too loud for me.|Nhạc to quá với tôi.
+husband|n|🤵|chồng|My husband cooks dinner.|Chồng tôi nấu bữa tối.|Her husband is a pilot.|Chồng cô ấy là phi công.
+wife|n|👰|vợ|His wife is a nurse.|Vợ anh ấy là y tá.|My wife and I have two kids.|Vợ chồng tôi có hai con.
+force|v||ép buộc|Don't force him to eat.|Đừng ép nó ăn.|You cannot force people to change.|Bạn không thể ép người khác thay đổi.
+load|v||chất lên, tải|Load the boxes into the truck.|Chất hộp lên xe tải.|The page takes long to load.|Trang tải lâu.
+effect|n||tác động, hiệu quả|The medicine has no effect.|Thuốc không có tác dụng.|Music has a good effect on me.|Âm nhạc có tác động tốt đến tôi.
+wish|v|🌠|ước, chúc|I wish you good luck.|Chúc bạn may mắn.|I wish I could fly.|Ước gì tôi biết bay.
+worth|adj||đáng giá|This ring is worth a lot.|Chiếc nhẫn này đáng giá lắm.|The museum is worth a visit.|Bảo tàng đáng để ghé thăm.
+brief|adj||ngắn gọn|Please keep it brief.|Hãy nói ngắn gọn.|We had a brief meeting.|Chúng tôi họp nhanh.
+unless|conj||trừ khi|I won't go unless you come.|Tôi không đi trừ khi bạn đến.|Unless it rains, we will walk.|Trừ khi trời mưa, ta sẽ đi bộ.
+behind|prep||phía sau|The dog is behind the door.|Con chó ở sau cánh cửa.|Who is sitting behind you?|Ai ngồi sau bạn vậy?
+site|n||địa điểm, trang web|This site is easy to use.|Trang này dễ dùng.|They are working at the building site.|Họ đang làm ở công trường.
+special|adj|🌟|đặc biệt, khác thường|Today is a special day.|Hôm nay là ngày đặc biệt.|She made a special cake.|Cô ấy làm một chiếc bánh đặc biệt.
+main|adj||chính|What is the main idea?|Ý chính là gì?|Use the main entrance.|Hãy đi cổng chính.
+trouble|n||rắc rối|I am in trouble.|Tôi gặp rắc rối rồi.|Sorry for the trouble.|Xin lỗi vì đã làm phiền.
+project|n||dự án|Our project starts in May.|Dự án của chúng tôi bắt đầu tháng Năm.|The project was a success.|Dự án đã thành công.
+quality|n||chất lượng|The quality is very good.|Chất lượng rất tốt.|We care about quality, not price.|Chúng tôi quan tâm chất lượng, không phải giá.
+share|v||chia sẻ|Share the cake with your sister.|Chia bánh với em đi.|We share an apartment.|Chúng tôi ở chung căn hộ.
+hit|v|🥊|đánh, va vào|Don't hit your brother.|Đừng đánh em.|The car hit a tree.|Chiếc xe đâm vào cây.
+fair|adj|⚖️|công bằng|That is not fair.|Thế là không công bằng.|He is a fair teacher.|Thầy ấy là giáo viên công bằng.
+news|n|📰|tin tức|I have good news for you.|Tôi có tin vui cho bạn.|We watch the news every evening.|Tối nào chúng tôi cũng xem tin tức.
+bottom|n||đáy, dưới cùng|The keys are at the bottom of my bag.|Chìa khóa ở đáy túi tôi.|Sign at the bottom of the page.|Ký ở cuối trang.
+note|n|🗒️|ghi chú|She left a note on the door.|Cô ấy để lại mẩu giấy trên cửa.|Take a note of this number.|Ghi lại số này nhé.
+step|n|👣|bước chân, bậc|Watch your step.|Cẩn thận bước chân.|The first step is the hardest.|Bước đầu tiên là khó nhất.
+subject|n||môn học, chủ đề|What is your favorite subject?|Môn bạn thích nhất là gì?|Let's change the subject.|Đổi chủ đề đi.
+machine|n|⚙️|máy móc|The coffee machine is broken.|Máy pha cà phê bị hỏng.|How does this machine work?|Máy này hoạt động thế nào?
+cool|adj|🧊|mát, ngầu|The evening air is cool.|Không khí buổi tối mát mẻ.|That is a cool jacket.|Cái áo khoác đó ngầu đấy.
+drop|v|💧|làm rơi|Don't drop the baby!|Đừng làm rơi em bé!|Prices drop after the holiday.|Giá giảm sau ngày lễ.
+land|n||đất đai|They bought some land.|Họ mua một mảnh đất.|The land here is dry.|Đất ở đây khô.
+period|n||giai đoạn|It was a hard period of my life.|Đó là giai đoạn khó khăn của đời tôi.|The test period is two weeks.|Giai đoạn dùng thử là hai tuần.
+bother|v||làm phiền|Don't bother your father now.|Đừng làm phiền bố lúc này.|Does the noise bother you?|Tiếng ồn có làm phiền bạn không?
+development|n||sự phát triển|Sleep helps brain development.|Giấc ngủ giúp não phát triển.|The development of the city was fast.|Thành phố phát triển nhanh.
+detail|n||chi tiết|Tell me every detail.|Kể tôi nghe từng chi tiết.|One small detail is missing.|Thiếu một chi tiết nhỏ.
+power|n|⚡|quyền lực, điện|The power is out again.|Lại mất điện.|He has the power to decide.|Anh ấy có quyền quyết định.
+tax|n|🧾|thuế|The price includes tax.|Giá đã gồm thuế.|I pay my tax every year.|Tôi đóng thuế mỗi năm.
+benefit|n||lợi ích|What is the benefit of this plan?|Lợi ích của kế hoạch này là gì?|Free lunch is a nice benefit.|Bữa trưa miễn phí là một quyền lợi hay.
+imagine|v|💭|tưởng tượng|Imagine a world without phones.|Hãy tưởng tượng thế giới không có điện thoại.|I cannot imagine life without you.|Tôi không thể tưởng tượng cuộc sống thiếu bạn.
+hang|v||treo|Hang your coat here.|Treo áo khoác ở đây.|Let's hang this picture on the wall.|Treo bức tranh này lên tường đi.
+education|n|🎓|giáo dục|Education is the key to success.|Giáo dục là chìa khóa thành công.|She got a good education.|Cô ấy được học hành tử tế.
+national|adj||thuộc quốc gia|The national team won.|Đội tuyển quốc gia đã thắng.|Phở is our national dish.|Phở là món ăn quốc gia của chúng ta.
+instead|adv||thay vào đó|I drank tea instead of coffee.|Tôi uống trà thay vì cà phê.|Let's stay home instead.|Thay vào đó ta ở nhà đi.
+bill|n|🧾|hóa đơn thanh toán|Can I have the bill, please?|Cho tôi xin hóa đơn.|The water bill is high this month.|Hóa đơn nước tháng này cao.
+catch|v|🥎|bắt, đón (xe)|Catch the ball!|Bắt bóng này!|I need to catch the last bus.|Tôi phải đón chuyến xe cuối.
+account|n|👤|tài khoản|I opened a bank account.|Tôi mở tài khoản ngân hàng.|Log in to your account.|Đăng nhập tài khoản của bạn.
+statement|n||lời tuyên bố, sao kê|The president made a statement.|Tổng thống đưa ra tuyên bố.|Check your bank statement.|Kiểm tra sao kê ngân hàng.
+board|n||cái bảng, ban quản trị|Write the answer on the board.|Viết đáp án lên bảng.|The board meets every month.|Ban quản trị họp hằng tháng.
+text|n|💬|văn bản, tin nhắn chữ|Read the text and answer.|Đọc văn bản rồi trả lời.|Send me a text when you arrive.|Nhắn tôi khi bạn tới nơi.
+dinner|n|🍽️|bữa tối|What is for dinner?|Tối nay ăn gì?|We had dinner at eight.|Chúng tôi ăn tối lúc tám giờ.
+noise|n|📢|tiếng ồn|What is that noise?|Tiếng ồn gì vậy?|I cannot sleep with this noise.|Tôi không ngủ được vì tiếng ồn này.
+push|v|🛒|đẩy|Push the door, don't pull.|Đẩy cửa, đừng kéo.|Can you help me push the car?|Bạn giúp tôi đẩy xe được không?
+accept|v||chấp nhận|I accept your apology.|Tôi chấp nhận lời xin lỗi.|Do you accept credit cards?|Ở đây nhận thẻ tín dụng không?
+kill|v||giết|Cats kill mice.|Mèo giết chuột.|This spray will kill the insects.|Bình xịt này sẽ diệt côn trùng.
+travel|v|🧳|du lịch, đi lại|I love to travel by train.|Tôi thích đi du lịch bằng tàu.|We travel twice a year.|Chúng tôi đi du lịch hai lần một năm.
+hair|n|💇|tóc|She has black hair.|Cô ấy có tóc đen.|I need to wash my hair.|Tôi cần gội đầu.
+specific|adj||cụ thể|Can you be more specific?|Bạn nói cụ thể hơn được không?|I have a specific question.|Tôi có một câu hỏi cụ thể.
+hate|v|😡|ghét|I hate getting up early.|Tôi ghét dậy sớm.|Cats hate water.|Mèo ghét nước.
+center|n|🎯|trung tâm|The hotel is in the center of town.|Khách sạn ở trung tâm thị trấn.|There is a new sports center.|Có một trung tâm thể thao mới.
+degree|n||độ, bằng cấp|It is thirty degrees, one degree hotter than yesterday.|Trời ba mươi độ, nóng hơn hôm qua một độ.|He has a degree in music.|Anh ấy có bằng âm nhạc.
+choose|v|👉|lựa chọn|Choose the best answer.|Chọn đáp án đúng nhất.|You can choose any seat.|Bạn có thể chọn bất kỳ ghế nào.
+research|n|🔬|nghiên cứu|She does research on cancer.|Cô ấy nghiên cứu về ung thư.|The research took five years.|Nghiên cứu kéo dài năm năm.
+body|n|🧍|cơ thể|My whole body hurts.|Cả người tôi đau.|Swimming is good for the body.|Bơi lội tốt cho cơ thể.
+rule|n||quy tắc, luật lệ|This is the first rule.|Đây là quy tắc đầu tiên.|Don't break the rule.|Đừng phá luật.
+produce|v|🏭|sản xuất|We produce two hundred cars a day.|Chúng tôi sản xuất hai trăm xe mỗi ngày.|Bees produce honey.|Ong tạo ra mật.
+size|n|📐|kích cỡ|What size do you wear?|Bạn mặc cỡ nào?|These two boxes are the same size.|Hai hộp này cùng kích cỡ.
+ahead|adv||phía trước, trước|There is a bridge ahead.|Phía trước có cây cầu.|Go ahead, I am listening.|Cứ nói đi, tôi đang nghe.
+fill|v||làm đầy, điền|Fill the bottle with water.|Đổ đầy nước vào chai.|Please fill in your name.|Vui lòng điền tên bạn.
+extra|adj||thêm, phụ|I need an extra blanket.|Tôi cần thêm một cái chăn.|Is there an extra charge?|Có tính phụ phí không?
+value|n|💎|giá trị|The value of the house went up.|Giá trị ngôi nhà tăng lên.|This has great value to me.|Cái này rất có giá trị với tôi.
+bag|n|👜|cái túi|I left my bag on the bus.|Tôi để quên túi trên xe buýt.|Do you need a bag?|Bạn có cần túi không?
+stage|n|🎭|sân khấu, giai đoạn|She walked onto the stage.|Cô ấy bước lên sân khấu.|We are at the last stage.|Chúng ta ở giai đoạn cuối.
+park|n|🏞️|công viên|We walk in the park.|Chúng tôi đi dạo trong công viên.|The park closes at ten.|Công viên đóng cửa lúc mười giờ.
+evening|n|🌆|buổi tối|Good evening, everyone.|Chào buổi tối mọi người.|I am free this evening.|Tối nay tôi rảnh.
+several|det||nhiều, vài|I called you several times.|Tôi gọi bạn mấy lần.|Several people were late.|Có vài người đến muộn.
+product|n|🧴|sản phẩm|This product sells well.|Sản phẩm này bán chạy.|We tested the new product.|Chúng tôi đã thử sản phẩm mới.
+wonderful|adj|🤩|tuyệt diệu|What a wonderful surprise!|Thật là một bất ngờ tuyệt diệu!|She is a wonderful mother.|Cô ấy là người mẹ tuyệt vời.
+relationship|n||mối quan hệ|They have a good relationship.|Họ có mối quan hệ tốt.|Trust is key in a relationship.|Niềm tin là cốt lõi của một mối quan hệ.
+floor|n||sàn nhà, tầng|The floor is wet.|Sàn nhà bị ướt.|I live on the fifth floor.|Tôi sống ở tầng năm.
+quick|adj|💨|nhanh gọn|Can I ask a quick question?|Tôi hỏi nhanh một câu được không?|We had a quick lunch.|Chúng tôi ăn trưa nhanh.
+lady|n|👵|quý bà, quý cô|An old lady lives next door.|Một bà cụ sống cạnh nhà.|This lady is waiting for you.|Quý bà này đang đợi bạn.
+aware|adj||nhận thức được|I am aware of the risk.|Tôi biết rõ rủi ro.|Were you aware of the change?|Bạn có biết về thay đổi này không?
+contact|v|📇|liên lạc|Please contact me by email.|Hãy liên lạc với tôi qua email.|Contact the school if you are late.|Liên hệ với trường nếu bạn đến muộn.
+single|adj||đơn, độc thân|I want a single room.|Tôi muốn phòng đơn.|Is he married or single?|Anh ấy có vợ hay độc thân?
+copy|v|📑|sao chép|Copy these words into your notebook.|Chép những từ này vào vở.|Don't copy my answers.|Đừng chép bài của tôi.
+trade|n|🤝|thương mại, buôn bán|Trade between the two countries is growing.|Buôn bán giữa hai nước đang tăng.|He works in the coffee trade.|Anh ấy làm nghề buôn cà phê.
+sale|n|🏷️|đợt giảm giá, việc bán|I bought it in a sale.|Tôi mua nó trong đợt giảm giá.|This house is for sale.|Ngôi nhà này đang bán.
+totally|adv||hoàn toàn (thân mật)|I totally forgot about it.|Tôi quên béng mất.|That is totally different.|Cái đó khác hẳn.
+therefore|adv||vì vậy|He was ill and therefore stayed home.|Anh ấy ốm nên ở nhà.|It is cheaper and therefore more popular.|Nó rẻ hơn nên phổ biến hơn.
+air|n|💨|không khí|I need some fresh air.|Tôi cần chút không khí trong lành.|The air is clean in the mountains.|Không khí trên núi trong lành.
+visit|v||ghé thăm|I visit my parents every month.|Tôi thăm bố mẹ mỗi tháng.|Come and visit us soon.|Sớm đến chơi nhà chúng tôi nhé.
+awful|adj|🤢|kinh khủng|The weather is awful.|Thời tiết thật kinh khủng.|This coffee tastes awful.|Cà phê này dở tệ.
+action|n|🎬|hành động|We need action, not words.|Ta cần hành động, không phải lời nói.|I like action movies.|Tôi thích phim hành động.
+completely|adv||một cách trọn vẹn|I completely agree with you.|Tôi hoàn toàn đồng ý với bạn.|The room was completely empty.|Căn phòng trống trơn.
+affect|v||ảnh hưởng đến|Noise can affect your sleep.|Tiếng ồn có thể ảnh hưởng giấc ngủ.|How will this affect us?|Điều này sẽ ảnh hưởng ta thế nào?
+cheap|adj|🪙|rẻ|This phone is cheap but good.|Điện thoại này rẻ mà tốt.|Is there a cheap hotel near here?|Gần đây có khách sạn rẻ không?
+receive|v|📥|nhận được|Did you receive my email?|Bạn nhận được email của tôi chưa?|You will receive a gift.|Bạn sẽ nhận được một món quà.
+require|v||đòi hỏi, yêu cầu|This job will require patience.|Công việc này đòi hỏi kiên nhẫn.|Plants require light and water.|Cây cần ánh sáng và nước.
+street|n|🚏|đường phố|I live on a quiet street.|Tôi sống trên con phố yên tĩnh.|Look before you cross the street.|Nhìn trước khi băng qua đường.
+focus|v|🎯|tập trung|Focus on your work.|Tập trung vào công việc đi.|I cannot focus with the TV on.|Tôi không tập trung được khi TV bật.
+surprise|n|🎉|sự ngạc nhiên|I have a surprise for you.|Tôi có bất ngờ cho bạn.|The party was a surprise.|Bữa tiệc là một bất ngờ.
+apply|v||nộp đơn, áp dụng|I want to apply for this job.|Tôi muốn nộp đơn xin việc này.|The rules apply to everyone.|Quy định áp dụng cho mọi người.
+correct|adj|✅|đúng, chính xác|Your spelling is correct.|Bạn viết đúng chính tả.|Is this the correct address?|Đây có đúng địa chỉ không?
+various|adj||đa dạng, nhiều loại|We sell various kinds of tea.|Chúng tôi bán nhiều loại trà.|He left for various reasons.|Anh ấy rời đi vì nhiều lý do.
+bet|v|🎰|cá cược|I bet you are hungry.|Tôi cá là bạn đói.|Don't bet money on games.|Đừng cá tiền vào trò chơi.
+normally|adv||bình thường thì|I normally take the bus.|Bình thường tôi đi xe buýt.|It normally opens at eight.|Bình thường nó mở lúc tám giờ.
+purpose|n||mục đích|What is the purpose of your visit?|Mục đích chuyến đi của bạn là gì?|He did it on purpose.|Anh ấy cố ý làm vậy.
+create|v|🎨|tạo ra, sáng tạo|Create a new password.|Tạo mật khẩu mới.|Artists create beautiful things.|Nghệ sĩ tạo ra những thứ đẹp đẽ.
+whatever|pron||bất cứ cái gì|Eat whatever you like.|Ăn gì tùy thích.|Whatever happens, call me.|Dù có chuyện gì cũng hãy gọi tôi.
+everybody|pron||tất cả mọi người|Everybody loves her.|Ai cũng quý cô ấy.|Is everybody ready?|Mọi người sẵn sàng chưa?
+involve|v||liên quan, đòi hỏi|Does the job involve travel?|Công việc có phải đi lại không?|Please don't involve me in this.|Đừng lôi tôi vào chuyện này.
+figure|n||con số, hình dáng|That figure is too high.|Con số đó cao quá.|I saw a dark figure outside.|Tôi thấy một bóng đen ngoài kia.
+response|n||sự phản hồi, đáp lại|I got no response to my email.|Email của tôi không được hồi âm.|What was her response?|Cô ấy đáp lại thế nào?
+fund|n|🏦|quỹ|We started a school fund.|Chúng tôi lập quỹ trường học.|The fund helps poor children.|Quỹ này giúp trẻ em nghèo.
+concern|n||mối lo ngại|Safety is our main concern.|An toàn là mối quan tâm chính của chúng tôi.|Thank you for your concern.|Cảm ơn bạn đã lo lắng.
+term|n||thuật ngữ, học kỳ|What does this term mean?|Thuật ngữ này nghĩa là gì?|The school term ends in May.|Học kỳ kết thúc vào tháng Năm.
+matter|v||quan trọng, có ý nghĩa|It does not matter to me.|Với tôi chuyện đó không quan trọng.|Small things matter.|Những điều nhỏ cũng quan trọng.
+perhaps|adv||có lẽ (trang trọng)|Perhaps she is still asleep.|Có lẽ cô ấy còn ngủ.|Perhaps we should wait.|Có lẽ ta nên đợi.

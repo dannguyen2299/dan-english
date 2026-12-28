@@ -1,0 +1,182 @@
+# A1 | Gia đình
+mother|n|👩|mẹ|My mother is a teacher.|Mẹ tôi là giáo viên.
+father|n|👨|bố, cha|My father drives a bus.|Bố tôi lái xe buýt.
+sister|n|👧|chị gái, em gái|My sister likes music.|Em gái tôi thích âm nhạc.
+brother|n|👦|anh trai, em trai|Her brother is ten years old.|Em trai cô ấy mười tuổi.
+baby|n|👶|em bé|The baby is sleeping now.|Em bé đang ngủ.
+grandmother|n|👵|bà|My grandmother cooks very well.|Bà tôi nấu ăn rất ngon.
+grandfather|n|👴|ông|His grandfather reads every morning.|Ông của anh ấy đọc sách mỗi sáng.
+family|n|🏡|gia đình|I love my family.|Tôi yêu gia đình mình.
+friend|n|🧑‍🤝‍🧑|bạn bè|She is my best friend.|Cô ấy là bạn thân nhất của tôi.
+wedding|n|💒|đám cưới|The wedding is on Sunday.|Đám cưới diễn ra vào Chủ nhật.
+birthday|n|🎂|sinh nhật|Today is my birthday.|Hôm nay là sinh nhật tôi.
+gift|n|🎁|món quà|This gift is for you.|Món quà này dành cho bạn.
+# A1 | Đồ ăn
+rice|n|🍚|cơm, gạo|We eat rice every day.|Chúng tôi ăn cơm mỗi ngày.
+bread|n|🍞|bánh mì|I want some bread.|Tôi muốn một ít bánh mì.
+egg|n|🥚|quả trứng|He eats an egg for breakfast.|Anh ấy ăn một quả trứng vào bữa sáng.
+meat|n|🥩|thịt|She does not eat meat.|Cô ấy không ăn thịt.
+fish|n|🐟|cá|We had fish for dinner.|Chúng tôi ăn cá vào bữa tối.
+soup|n|🍲|canh, súp|The soup is very hot.|Bát canh rất nóng.
+noodles|n|🍜|mì, bún, phở|I like noodles with beef.|Tôi thích mì với thịt bò.
+cheese|n|🧀|phô mai|Do you like cheese?|Bạn có thích phô mai không?
+salt|n|🧂|muối|Please pass me the salt.|Làm ơn đưa tôi lọ muối.
+cake|n|🍰|bánh ngọt|This cake is too sweet.|Cái bánh này ngọt quá.
+salad|n|🥗|món rau trộn|I made a salad for lunch.|Tôi làm món rau trộn cho bữa trưa.
+chicken|n|🍗|thịt gà|The chicken smells great.|Món gà thơm quá.
+# A1 | Trái cây và rau
+apple|n|🍎|quả táo|She eats an apple every morning.|Cô ấy ăn một quả táo mỗi sáng.
+banana|n|🍌|quả chuối|The banana is yellow.|Quả chuối màu vàng.
+orange|n|🍊|quả cam|He cut the orange in half.|Anh ấy cắt đôi quả cam.
+grape|n|🍇|quả nho|This grape is very sweet.|Quả nho này rất ngọt.
+mango|n|🥭|quả xoài|A ripe mango smells sweet.|Quả xoài chín có mùi thơm ngọt.
+watermelon|n|🍉|dưa hấu|We share a watermelon in summer.|Chúng tôi ăn chung quả dưa hấu vào mùa hè.
+lemon|n|🍋|quả chanh vàng|Add some lemon to the tea.|Thêm chút chanh vào trà.
+carrot|n|🥕|cà rốt|The rabbit eats a carrot.|Con thỏ ăn củ cà rốt.
+potato|n|🥔|khoai tây|I need one more potato.|Tôi cần thêm một củ khoai tây.
+tomato|n|🍅|cà chua|This tomato is not ripe.|Quả cà chua này chưa chín.
+onion|n|🧅|hành tây|The onion makes me cry.|Củ hành tây làm tôi chảy nước mắt.
+corn|n|🌽|ngô, bắp|They grow corn here.|Họ trồng ngô ở đây.
+# A1 | Đồ uống và bàn ăn
+water|n|💧|nước|Drink more water every day.|Hãy uống nhiều nước hơn mỗi ngày.
+milk|n|🥛|sữa|The child drinks warm milk.|Đứa trẻ uống sữa ấm.
+coffee|n|☕|cà phê|I drink coffee at work.|Tôi uống cà phê ở chỗ làm.
+tea|n|🍵|trà|Would you like some tea?|Bạn có muốn uống chút trà không?
+juice|n|🧃|nước ép|Orange juice is my favorite.|Nước cam là món tôi thích nhất.
+beer|n|🍺|bia|He ordered a cold beer.|Anh ấy gọi một cốc bia lạnh.
+bottle|n|🍼|cái chai, bình|The bottle is empty.|Cái bình hết rồi.
+ice|n|🧊|đá, băng|No ice for me, please.|Làm ơn không cho đá vào cốc của tôi.
+spoon|n|🥄|cái thìa, muỗng|I need a clean spoon.|Tôi cần một cái thìa sạch.
+knife|n|🔪|con dao|Be careful with that knife.|Cẩn thận với con dao đó.
+bowl|n|🥣|cái bát, tô|Put the soup in a bowl.|Cho canh vào bát.
+chopsticks|n|🥢|đôi đũa|Can you use chopsticks?|Bạn biết dùng đũa không?
+# A1 | Trong nhà
+house|n|🏠|ngôi nhà|Their house has two floors.|Nhà họ có hai tầng.
+door|n|🚪|cửa ra vào|Please close the door.|Làm ơn đóng cửa lại.
+window|n|🪟|cửa sổ|Open the window, please.|Làm ơn mở cửa sổ ra.
+bed|n|🛏️|cái giường|The cat is on the bed.|Con mèo ở trên giường.
+chair|n|🪑|cái ghế|This chair is broken.|Cái ghế này bị hỏng.
+lamp|n|💡|cái đèn|Turn on the lamp.|Bật đèn lên đi.
+key|n|🔑|chìa khóa|I lost my key.|Tôi làm mất chìa khóa rồi.
+clock|n|⏰|đồng hồ|The clock is ten minutes fast.|Đồng hồ chạy nhanh mười phút.
+mirror|n|🪞|cái gương|She looks in the mirror.|Cô ấy soi gương.
+toilet|n|🚽|nhà vệ sinh, bồn cầu|Where is the toilet?|Nhà vệ sinh ở đâu?
+soap|n|🧼|xà phòng|Wash your hands with soap.|Hãy rửa tay bằng xà phòng.
+broom|n|🧹|cái chổi|The broom is behind the door.|Cái chổi ở sau cửa.
+# A1 | Quần áo
+shirt|n|👕|áo sơ mi, áo|He wears a white shirt.|Anh ấy mặc áo trắng.
+dress|n|👗|váy liền|That dress looks lovely.|Chiếc váy đó trông đẹp quá.
+shoes|n|👟|đôi giày|My shoes are wet.|Giày của tôi bị ướt.
+hat|n|👒|cái mũ, nón|Wear a hat in the sun.|Hãy đội mũ khi trời nắng.
+socks|n|🧦|đôi tất, vớ|These socks are warm.|Đôi tất này ấm.
+coat|n|🧥|áo khoác dài|Take your coat with you.|Mang theo áo khoác nhé.
+gloves|n|🧤|găng tay|I wear gloves in winter.|Tôi đeo găng tay vào mùa đông.
+glasses|n|👓|kính mắt|I cannot read without glasses.|Không có kính tôi không đọc được.
+umbrella|n|☂️|cái ô, dù|Bring an umbrella today.|Hôm nay nhớ mang ô.
+ring|n|💍|chiếc nhẫn|She lost her ring.|Cô ấy làm mất nhẫn.
+backpack|n|🎒|ba lô|My laptop is in my backpack.|Máy tính của tôi ở trong ba lô.
+scarf|n|🧣|khăn quàng|The scarf is made of wool.|Khăn quàng làm bằng len.
+# A1 | Con vật
+dog|n|🐶|con chó|The dog is very friendly.|Con chó rất thân thiện.
+cat|n|🐱|con mèo|My cat sleeps all day.|Mèo của tôi ngủ cả ngày.
+bird|n|🐦|con chim|A bird is singing outside.|Một con chim đang hót bên ngoài.
+cow|n|🐄|con bò|The cow gives us milk.|Con bò cho chúng ta sữa.
+pig|n|🐷|con lợn, heo|The pig is very fat.|Con lợn rất béo.
+duck|n|🦆|con vịt|The duck swims in the lake.|Con vịt bơi trong hồ.
+horse|n|🐴|con ngựa|He can ride a horse.|Anh ấy biết cưỡi ngựa.
+rabbit|n|🐰|con thỏ|The rabbit has long ears.|Con thỏ có đôi tai dài.
+monkey|n|🐵|con khỉ|The monkey took my banana.|Con khỉ lấy mất quả chuối của tôi.
+elephant|n|🐘|con voi|An elephant never forgets.|Con voi không bao giờ quên.
+snake|n|🐍|con rắn|There is a snake in the garden.|Có một con rắn trong vườn.
+mouse|n|🐭|con chuột|The cat chased the mouse.|Con mèo đuổi con chuột.
+# A1 | Cơ thể
+eye|n|👁️|mắt|My left eye hurts.|Mắt trái của tôi bị đau.
+ear|n|👂|tai|She whispered in my ear.|Cô ấy thì thầm vào tai tôi.
+nose|n|👃|mũi|Your nose is red.|Mũi bạn đỏ kìa.
+mouth|n|👄|miệng|Open your mouth, please.|Làm ơn há miệng ra.
+tooth|n|🦷|răng|The child lost a tooth.|Đứa trẻ bị rụng một chiếc răng.
+hand|n|✋|bàn tay|Raise your hand to speak.|Giơ tay lên để phát biểu.
+arm|n|💪|cánh tay|He broke his arm.|Anh ấy bị gãy tay.
+leg|n|🦵|chân|My leg is tired.|Chân tôi mỏi.
+foot|n|🦶|bàn chân|She hurt her foot.|Cô ấy bị đau bàn chân.
+brain|n|🧠|bộ não|Sleep is good for the brain.|Ngủ tốt cho não.
+heart|n|❤️|trái tim|He has a kind heart.|Anh ấy có trái tim nhân hậu.
+bone|n|🦴|xương|The dog hides a bone.|Con chó giấu một khúc xương.
+# A1 | Trường học
+school|n|🏫|trường học|The school opens at seven.|Trường mở cửa lúc bảy giờ.
+teacher|n|🧑‍🏫|giáo viên|Our teacher is very patient.|Giáo viên của chúng tôi rất kiên nhẫn.
+student|n|🧑‍🎓|học sinh, sinh viên|Every student has a desk.|Mỗi học sinh có một cái bàn.
+book|n|📖|quyển sách|This book is interesting.|Quyển sách này thú vị.
+pen|n|🖊️|bút mực, bút bi|Can I borrow your pen?|Cho tôi mượn bút được không?
+pencil|n|✏️|bút chì|Write it with a pencil.|Hãy viết bằng bút chì.
+ruler|n|📏|thước kẻ|Use a ruler to draw lines.|Dùng thước để kẻ đường thẳng.
+notebook|n|📓|quyển vở|Write the word in your notebook.|Viết từ đó vào vở.
+scissors|n|✂️|cái kéo|These scissors are sharp.|Cái kéo này sắc.
+paper|n|📄|giấy|I need a piece of paper.|Tôi cần một tờ giấy.
+map|n|🗺️|bản đồ|Look at the map.|Hãy nhìn bản đồ.
+homework|n|📝|bài tập về nhà|I finished my homework.|Tôi làm xong bài tập rồi.
+# A1 | Màu sắc
+red|adj|🔴|màu đỏ|She drives a red car.|Cô ấy lái xe màu đỏ.
+blue|adj|🔵|màu xanh dương|The sky is blue today.|Hôm nay trời xanh.
+green|adj|🟢|màu xanh lá|The green light is on.|Đèn xanh đang bật.
+yellow|adj|🟡|màu vàng|He bought yellow flowers.|Anh ấy mua hoa màu vàng.
+black|adj|⚫|màu đen|I like black coffee.|Tôi thích cà phê đen.
+white|adj|⚪|màu trắng|The walls are white.|Những bức tường màu trắng.
+brown|adj|🟤|màu nâu|She has brown eyes.|Cô ấy có đôi mắt nâu.
+purple|adj|🟣|màu tím|I write with purple ink.|Tôi viết bằng mực tím.
+pink|adj|🌸|màu hồng|The baby has a pink blanket.|Em bé có chiếc chăn màu hồng.
+star|n|⭐|ngôi sao|One star is very bright.|Có một ngôi sao rất sáng.
+rainbow|n|🌈|cầu vồng|We saw a rainbow after the rain.|Chúng tôi thấy cầu vồng sau mưa.
+paint|v|🎨|sơn, vẽ màu|Let's paint the room together.|Cùng sơn căn phòng nào.
+# A1 | Hành động hằng ngày
+run|v|🏃|chạy|I run in the park.|Tôi chạy bộ trong công viên.
+walk|v|🚶|đi bộ|We walk to school together.|Chúng tôi cùng đi bộ đến trường.
+sleep|v|😴|ngủ|I sleep eight hours a night.|Tôi ngủ tám tiếng mỗi đêm.
+eat|v|🍽️|ăn|Let's eat dinner together.|Cùng ăn tối nào.
+swim|v|🏊|bơi|They swim every weekend.|Họ bơi vào mỗi cuối tuần.
+dance|v|💃|nhảy, múa|She loves to dance.|Cô ấy thích nhảy.
+sing|v|🎤|hát|He can sing very well.|Anh ấy hát rất hay.
+write|v|✍️|viết|Please write your name here.|Làm ơn viết tên bạn ở đây.
+cry|v|😢|khóc|Please don't cry.|Đừng khóc nhé.
+laugh|v|😂|cười to|You always make me laugh.|Bạn luôn làm tôi cười.
+listen|v|🎧|lắng nghe|I listen to music at night.|Tôi nghe nhạc vào buổi tối.
+think|v|🤔|suy nghĩ|I need time to think.|Tôi cần thời gian để suy nghĩ.
+# A1 | Thời tiết
+sun|n|☀️|mặt trời|The sun rises in the east.|Mặt trời mọc ở phía đông.
+rain|n|🌧️|mưa|The rain will stop soon.|Mưa sẽ sớm tạnh.
+snow|n|❄️|tuyết|I have never seen snow.|Tôi chưa từng thấy tuyết.
+wind|n|🌬️|gió|The wind is strong today.|Hôm nay gió mạnh.
+cloud|n|☁️|đám mây|There is not a cloud in the sky.|Trời không một gợn mây.
+storm|n|⛈️|cơn bão, dông|The storm is coming tonight.|Cơn bão sẽ đến tối nay.
+hot|adj|🥵|nóng|It is too hot outside.|Ngoài trời nóng quá.
+cold|adj|🥶|lạnh|My hands are cold.|Tay tôi lạnh.
+moon|n|🌙|mặt trăng|The moon is full tonight.|Tối nay trăng tròn.
+fog|n|🌫️|sương mù|Drive slowly in the fog.|Hãy lái chậm khi có sương mù.
+temperature|n|🌡️|nhiệt độ|The temperature is rising.|Nhiệt độ đang tăng.
+fire|n|🔥|lửa|Sit near the fire.|Hãy ngồi gần đống lửa.
+# A1 | Phương tiện
+car|n|🚗|ô tô|He washes his car on Sunday.|Anh ấy rửa xe vào Chủ nhật.
+bus|n|🚌|xe buýt|The bus is late again.|Xe buýt lại đến muộn.
+bicycle|n|🚲|xe đạp|I ride my bicycle to work.|Tôi đạp xe đi làm.
+motorbike|n|🏍️|xe máy|He sold his old motorbike.|Anh ấy bán chiếc xe máy cũ.
+train|n|🚆|tàu hỏa|The train leaves at noon.|Tàu rời ga lúc giữa trưa.
+plane|n|✈️|máy bay|The plane lands in ten minutes.|Máy bay sẽ hạ cánh sau mười phút.
+boat|n|⛵|con thuyền|We crossed the river by boat.|Chúng tôi qua sông bằng thuyền.
+taxi|n|🚕|xe taxi|Let's take a taxi home.|Đi taxi về nhà nhé.
+truck|n|🚚|xe tải|The truck carries fresh fruit.|Xe tải chở trái cây tươi.
+ship|n|🚢|tàu thủy|The ship arrives tomorrow.|Con tàu sẽ đến vào ngày mai.
+bridge|n|🌉|cây cầu|The bridge is very long.|Cây cầu rất dài.
+road|n|🛣️|con đường|This road goes to the beach.|Con đường này dẫn ra biển.
+# A1 | Cảm xúc
+happy|adj|😊|vui, hạnh phúc|I am happy to see you.|Tôi vui khi gặp bạn.
+sad|adj|😞|buồn|Why are you so sad?|Sao bạn buồn thế?
+angry|adj|😠|tức giận|Please don't be angry.|Đừng giận nhé.
+tired|adj|😫|mệt|I am tired after work.|Tôi mệt sau giờ làm.
+scared|adj|😱|sợ hãi|The child is scared of dogs.|Đứa trẻ sợ chó.
+surprised|adj|😲|ngạc nhiên|She was surprised by the news.|Cô ấy ngạc nhiên vì tin đó.
+sick|adj|🤒|ốm, bệnh|He is sick today.|Hôm nay anh ấy bị ốm.
+hungry|adj|🤤|đói|I am hungry, let's eat.|Tôi đói rồi, ăn thôi.
+love|v|🥰|yêu|I love this song.|Tôi yêu bài hát này.
+smile|v|🙂|mỉm cười|Please smile for the camera.|Cười lên để chụp ảnh nào.
+shy|adj|😳|nhút nhát|He is shy with new people.|Anh ấy nhút nhát với người lạ.
+proud|adj|😌|tự hào|I am proud of you.|Tôi tự hào về bạn.

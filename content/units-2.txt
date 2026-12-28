@@ -1,0 +1,130 @@
+# A2 | Trong thành phố
+hospital|n|🏥|bệnh viện|The hospital is near my house.|Bệnh viện ở gần nhà tôi.
+bank|n|🏦|ngân hàng|The bank closes at four.|Ngân hàng đóng cửa lúc bốn giờ.
+hotel|n|🏨|khách sạn|Our hotel has a pool.|Khách sạn của chúng tôi có hồ bơi.
+factory|n|🏭|nhà máy|My uncle works in a factory.|Chú tôi làm việc trong nhà máy.
+church|n|⛪|nhà thờ|The old church is beautiful.|Nhà thờ cổ rất đẹp.
+museum|n|🏛️|viện bảo tàng|The museum is free on Mondays.|Bảo tàng miễn phí vào thứ Hai.
+library|n|📚|thư viện|I study in the library.|Tôi học trong thư viện.
+restaurant|n|🍴|nhà hàng|This restaurant is always busy.|Nhà hàng này lúc nào cũng đông.
+market|n|🛒|chợ|She buys vegetables at the market.|Cô ấy mua rau ở chợ.
+stadium|n|🏟️|sân vận động|The stadium was full of fans.|Sân vận động chật kín người hâm mộ.
+apartment|n|🏢|căn hộ|They rent a small apartment.|Họ thuê một căn hộ nhỏ.
+fountain|n|⛲|đài phun nước|Meet me at the fountain.|Gặp tôi ở đài phun nước nhé.
+# A2 | Du lịch
+passport|n|🛂|hộ chiếu|Don't forget your passport.|Đừng quên hộ chiếu.
+luggage|n|🧳|hành lý|My luggage is very heavy.|Hành lý của tôi rất nặng.
+ticket|n|🎫|vé|I bought a ticket online.|Tôi mua vé trên mạng.
+beach|n|🏖️|bãi biển|The beach is quiet in winter.|Bãi biển vắng vẻ vào mùa đông.
+island|n|🏝️|hòn đảo|We stayed on a small island.|Chúng tôi ở trên một hòn đảo nhỏ.
+mountain|n|⛰️|núi|They climbed the mountain together.|Họ cùng nhau leo núi.
+tent|n|⛺|cái lều|We slept in a tent.|Chúng tôi ngủ trong lều.
+camera|n|📷|máy ảnh|This camera takes great pictures.|Máy ảnh này chụp rất đẹp.
+compass|n|🧭|la bàn|A compass always points north.|La bàn luôn chỉ hướng bắc.
+desert|n|🏜️|sa mạc|The desert is cold at night.|Sa mạc lạnh vào ban đêm.
+departure|n|🛫|sự khởi hành|Our departure was delayed again.|Chuyến khởi hành của chúng tôi lại bị hoãn.
+arrival|n|🛬|sự đến nơi|Call me after your arrival.|Hãy gọi cho tôi sau khi bạn đến nơi.
+# A2 | Sức khỏe
+doctor|n|🧑‍⚕️|bác sĩ|You should see a doctor.|Bạn nên đi khám bác sĩ.
+medicine|n|💊|thuốc|Take this medicine after meals.|Uống thuốc này sau bữa ăn.
+fever|n|🤒|cơn sốt|He has a high fever.|Anh ấy bị sốt cao.
+cough|v|😷|ho|I cough a lot at night.|Tôi ho nhiều vào ban đêm.
+injection|n|💉|mũi tiêm|The injection did not hurt.|Mũi tiêm không đau.
+blood|n|🩸|máu|They tested my blood.|Họ xét nghiệm máu của tôi.
+headache|n|🤕|cơn đau đầu|This noise gives me a headache.|Tiếng ồn này làm tôi đau đầu.
+bandage|n|🩹|băng cá nhân|Put a bandage on the cut.|Dán băng lên vết cắt.
+exercise|v|🏋️|tập thể dục|I exercise three times a week.|Tôi tập thể dục ba lần một tuần.
+ambulance|n|🚑|xe cứu thương|Someone called an ambulance.|Ai đó đã gọi xe cứu thương.
+breathe|v|😮‍💨|thở, hít thở|Relax and breathe slowly.|Thư giãn và thở chậm.
+healthy|adj|🥦|khỏe mạnh, lành mạnh|Vegetables keep you healthy.|Rau giúp bạn khỏe mạnh.
+# A2 | Nấu ăn
+kitchen|n|🧑‍🍳|nhà bếp|The kitchen smells wonderful.|Căn bếp thơm quá.
+fry|v|🍳|chiên, rán|Fry the eggs for two minutes.|Rán trứng trong hai phút.
+butter|n|🧈|bơ|Melt the butter in a pan.|Làm chảy bơ trong chảo.
+garlic|n|🧄|tỏi|Add more garlic to the sauce.|Thêm tỏi vào nước sốt.
+mushroom|n|🍄|nấm|I found a mushroom in the forest.|Tôi tìm thấy một cây nấm trong rừng.
+pepper|n|🌶️|ớt, tiêu|This pepper is really spicy.|Quả ớt này cay thật.
+honey|n|🍯|mật ong|I put honey in my tea.|Tôi cho mật ong vào trà.
+shrimp|n|🦐|con tôm|The shrimp is fresh today.|Hôm nay tôm tươi.
+delicious|adj|😋|ngon|Your soup is delicious.|Món canh của bạn ngon quá.
+peanut|n|🥜|đậu phộng, lạc|He is allergic to peanut butter.|Anh ấy dị ứng với bơ đậu phộng.
+pancake|n|🥞|bánh kếp|The first pancake always burns.|Cái bánh kếp đầu tiên lúc nào cũng cháy.
+dumpling|n|🥟|bánh bao, há cảo|She taught me to make a dumpling.|Cô ấy dạy tôi làm há cảo.
+# A2 | Thể thao và giải trí
+football|n|⚽|bóng đá|We play football after school.|Chúng tôi chơi bóng đá sau giờ học.
+tennis|n|🎾|quần vợt|She plays tennis on Fridays.|Cô ấy chơi quần vợt vào thứ Sáu.
+guitar|n|🎸|đàn ghi-ta|He is learning the guitar.|Anh ấy đang học ghi-ta.
+piano|n|🎹|đàn piano|The piano needs tuning.|Cây piano cần lên dây.
+movie|n|🎬|phim|The movie starts at eight.|Phim bắt đầu lúc tám giờ.
+medal|n|🏅|huy chương|She won a gold medal.|Cô ấy giành huy chương vàng.
+kite|n|🪁|con diều|The kite flew very high.|Con diều bay rất cao.
+chess|n|♟️|cờ vua|My grandfather teaches me chess.|Ông dạy tôi chơi cờ vua.
+puzzle|n|🧩|trò xếp hình, câu đố|The puzzle has five hundred pieces.|Bộ xếp hình có năm trăm mảnh.
+drum|n|🥁|cái trống|He hit the drum loudly.|Anh ấy đánh trống rất to.
+fishing|n|🎣|câu cá|We go fishing in the spring.|Chúng tôi đi câu cá vào mùa xuân.
+winner|n|🏆|người chiến thắng|The winner gets a free trip.|Người thắng được một chuyến đi miễn phí.
+# A2 | Thiên nhiên
+tree|n|🌳|cây|That tree is very old.|Cái cây đó rất già.
+flower|n|🌷|bông hoa|He gave her a flower.|Anh ấy tặng cô ấy một bông hoa.
+leaf|n|🍁|chiếc lá|A leaf fell on my head.|Một chiếc lá rơi lên đầu tôi.
+grass|n|🌿|cỏ|The grass is still wet.|Cỏ vẫn còn ướt.
+wave|n|🌊|con sóng|A big wave hit the boat.|Một con sóng lớn đánh vào thuyền.
+volcano|n|🌋|núi lửa|The volcano is still active.|Ngọn núi lửa vẫn còn hoạt động.
+earth|n|🌍|trái đất|The earth goes around the sun.|Trái đất quay quanh mặt trời.
+seed|n|🌱|hạt giống|Plant the seed in spring.|Hãy gieo hạt vào mùa xuân.
+butterfly|n|🦋|con bướm|A butterfly landed on my hand.|Một con bướm đậu lên tay tôi.
+bee|n|🐝|con ong|A bee is on that flower.|Có con ong trên bông hoa kia.
+rock|n|🪨|tảng đá|He sat on a large rock.|Anh ấy ngồi trên một tảng đá lớn.
+wood|n|🪵|gỗ|The table is made of wood.|Cái bàn làm bằng gỗ.
+# A2 | Nghề nghiệp
+farmer|n|🧑‍🌾|nông dân|The farmer wakes up early.|Người nông dân dậy sớm.
+engineer|n|👷|kỹ sư|My brother is an engineer.|Anh trai tôi là kỹ sư.
+driver|n|🚖|tài xế|The driver knows a short way.|Tài xế biết một đường tắt.
+artist|n|🧑‍🎨|họa sĩ, nghệ sĩ|The artist sold two paintings.|Họa sĩ bán được hai bức tranh.
+pilot|n|🧑‍✈️|phi công|The pilot spoke to the passengers.|Phi công nói chuyện với hành khách.
+police|n|👮|cảnh sát|Call the police now.|Hãy gọi cảnh sát ngay.
+firefighter|n|🧑‍🚒|lính cứu hỏa|A firefighter saved the cat.|Một lính cứu hỏa đã cứu con mèo.
+scientist|n|🧑‍🔬|nhà khoa học|The scientist studies ocean life.|Nhà khoa học nghiên cứu sinh vật biển.
+mechanic|n|🧑‍🔧|thợ máy|The mechanic fixed my engine.|Thợ máy đã sửa động cơ cho tôi.
+singer|n|🧑‍🎤|ca sĩ|The singer has a lovely voice.|Ca sĩ có giọng hát hay.
+judge|n|🧑‍⚖️|thẩm phán|The judge asked one question.|Thẩm phán hỏi một câu.
+astronaut|n|🧑‍🚀|phi hành gia|The astronaut walked in space.|Phi hành gia đi bộ ngoài không gian.
+# A2 | Mua sắm và tiền bạc
+money|n|💰|tiền|I don't have enough money.|Tôi không có đủ tiền.
+price|n|🏷️|giá cả|The price went up again.|Giá lại tăng.
+buy|v|🛍️|mua|I want to buy new shoes.|Tôi muốn mua giày mới.
+pay|v|💳|trả tiền|Can I pay by card?|Tôi trả bằng thẻ được không?
+receipt|n|🧾|hóa đơn, biên lai|Keep the receipt just in case.|Giữ biên lai phòng khi cần.
+coin|n|🪙|đồng xu|I found a coin on the street.|Tôi nhặt được đồng xu trên đường.
+wallet|n|👛|cái ví|I left my wallet at home.|Tôi để quên ví ở nhà.
+package|n|📦|gói hàng|Your package arrived this morning.|Gói hàng của bạn đến sáng nay.
+expensive|adj|💎|đắt tiền|That watch is too expensive.|Cái đồng hồ đó đắt quá.
+sell|v|🏪|bán|They sell fresh bread here.|Ở đây họ bán bánh mì tươi.
+save|v|🐖|tiết kiệm|I save money every month.|Tôi tiết kiệm tiền mỗi tháng.
+scale|n|⚖️|cái cân|Put the fruit on the scale.|Đặt trái cây lên cân.
+# A2 | Thời gian và lịch
+calendar|n|📅|lịch|Mark the date on your calendar.|Đánh dấu ngày đó vào lịch.
+morning|n|🌅|buổi sáng|I feel fresh in the morning.|Tôi thấy sảng khoái vào buổi sáng.
+night|n|🌃|ban đêm|The city is beautiful at night.|Thành phố đẹp vào ban đêm.
+hour|n|🕐|giờ, tiếng đồng hồ|The trip takes one hour.|Chuyến đi mất một tiếng.
+wait|v|⏳|chờ đợi|Please wait for me here.|Làm ơn đợi tôi ở đây.
+early|adv|🐓|sớm|I wake up early on weekdays.|Tôi dậy sớm vào ngày thường.
+holiday|n|🎉|ngày lễ, kỳ nghỉ|Tomorrow is a public holiday.|Mai là ngày lễ.
+spring|n|🌼|mùa xuân|The garden is lovely in spring.|Khu vườn đẹp vào mùa xuân.
+autumn|n|🍂|mùa thu|The leaves fall in autumn.|Lá rụng vào mùa thu.
+winter|n|⛄|mùa đông|This winter is very long.|Mùa đông này rất dài.
+summer|n|🌞|mùa hè|We travel every summer.|Chúng tôi đi du lịch mỗi mùa hè.
+future|n|🔮|tương lai|Nobody knows the future.|Không ai biết trước tương lai.
+# A2 | Từ trái nghĩa hay gặp
+big|adj|🐋|to, lớn|They live in a big house.|Họ sống trong ngôi nhà lớn.
+small|adj|🐜|nhỏ, bé|This room is too small.|Căn phòng này nhỏ quá.
+fast|adj|🐆|nhanh|He is a fast runner.|Anh ấy là người chạy nhanh.
+slow|adj|🐌|chậm|My computer is very slow.|Máy tính của tôi rất chậm.
+strong|adj|🦾|mạnh, khỏe|You are strong enough to lift it.|Bạn đủ khỏe để nhấc nó lên.
+heavy|adj|🪨|nặng|This box is really heavy.|Cái hộp này nặng thật.
+light|adj|🪶|nhẹ|My new laptop is light.|Máy tính mới của tôi nhẹ.
+clean|adj|✨|sạch sẽ|Keep your room clean.|Hãy giữ phòng sạch sẽ.
+dirty|adj|🗑️|bẩn|His shoes are dirty.|Giày của anh ấy bẩn.
+loud|adj|📢|ồn, to tiếng|The music is too loud.|Nhạc to quá.
+quiet|adj|🤫|yên tĩnh|Please be quiet in here.|Làm ơn giữ yên lặng ở đây.
+new|adj|🆕|mới|I started a new job.|Tôi bắt đầu công việc mới.

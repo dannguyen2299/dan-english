@@ -1,0 +1,2 @@
+{ "name": "vo-tu-vung", "private": true, "type": "module", "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server/index.mjs", "test": "node --test test/*.test.mjs", "content": "node scripts/build-content.mjs && node scripts/make-audio.mjs", "setup": "bash scripts/setup.sh" } }

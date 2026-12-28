@@ -1,0 +1,148 @@
+know|v||biết|I know the answer.|Tôi biết câu trả lời.|Do you know her name?|Bạn có biết tên cô ấy không?
+get|v||nhận, lấy được|Where did you get that?|Bạn lấy cái đó ở đâu?|I get many emails every day.|Tôi nhận nhiều email mỗi ngày.
+go|v||đi|I go to bed at ten.|Tôi đi ngủ lúc mười giờ.|Let's go home now.|Mình về nhà thôi.
+say|v||nói ra, nói rằng|What did you say?|Bạn vừa nói gì?|They say it will rain.|Họ nói trời sẽ mưa.
+mean|v||có nghĩa là, ý là|What does this word mean?|Từ này nghĩa là gì?|I mean the other one.|Ý tôi là cái kia.
+see|v|👀|nhìn thấy|I can see the river from here.|Từ đây tôi nhìn thấy con sông.|Did you see my phone?|Bạn có thấy điện thoại của tôi không?
+want|v||muốn|I want to go home.|Tôi muốn về nhà.|What do you want for lunch?|Bạn muốn ăn trưa món gì?
+come|v||đến, tới|Can you come to my house?|Bạn đến nhà tôi được không?|My parents come every summer.|Bố mẹ tôi đến vào mỗi mùa hè.
+look|v||nhìn, trông có vẻ|You look tired today.|Hôm nay trông bạn mệt.|Please look at the screen.|Hãy nhìn lên màn hình.
+make|v||làm ra, tạo ra|I make breakfast for my kids.|Tôi làm bữa sáng cho các con.|They make shoes in this town.|Họ làm giày ở thị trấn này.
+take|v||cầm, lấy, mang đi|Please take a seat.|Mời bạn ngồi.|Don't forget to take your keys.|Đừng quên cầm chìa khóa.
+give|v||cho, đưa|Give me five minutes.|Cho tôi năm phút.|I will give you my number.|Tôi sẽ đưa bạn số của tôi.
+work|v||làm việc|I work from home on Fridays.|Tôi làm việc ở nhà vào thứ Sáu.|This machine does not work.|Cái máy này không hoạt động.
+use|v||sử dụng|Can I use your phone?|Tôi dùng điện thoại của bạn được không?|We use this room for meetings.|Chúng tôi dùng phòng này để họp.
+need|v||cần|I need your help.|Tôi cần bạn giúp.|You need to rest today.|Hôm nay bạn cần nghỉ ngơi.
+talk|v||trò chuyện|We need to talk.|Chúng ta cần nói chuyện.|They talk on the phone every night.|Họ nói chuyện điện thoại mỗi tối.
+tell|v||kể, bảo cho biết|Tell me about your day.|Kể tôi nghe về ngày của bạn đi.|Please tell him to wait.|Hãy bảo anh ấy đợi.
+try|v||thử, cố gắng|Try this cake, it is good.|Thử cái bánh này đi, ngon lắm.|I will try my best.|Tôi sẽ cố gắng hết sức.
+put|v||đặt, để|Put your bag on the table.|Đặt túi của bạn lên bàn.|Where did I put my glasses?|Tôi để kính ở đâu nhỉ?
+let|v||để cho, cho phép|Let me help you.|Để tôi giúp bạn.|My boss let me leave early.|Sếp cho tôi về sớm.
+call|v|📞|gọi điện, gọi là|I will call you tonight.|Tối nay tôi sẽ gọi cho bạn.|My friends call me Nam.|Bạn bè gọi tôi là Nam.
+start|v||bắt đầu|We start work at eight.|Chúng tôi bắt đầu làm lúc tám giờ.|The car will not start.|Xe không nổ máy.
+find|v||tìm thấy|I cannot find my wallet.|Tôi không tìm thấy ví.|Did you find a good hotel?|Bạn tìm được khách sạn tốt chưa?
+ask|v||hỏi, nhờ|Can I ask you a question?|Tôi hỏi bạn một câu được không?|Ask your sister to help.|Nhờ chị bạn giúp đi.
+now|adv||bây giờ|I am busy now.|Bây giờ tôi đang bận.|Now it is your turn.|Giờ đến lượt bạn.
+some|det||một vài, một ít|I bought some apples.|Tôi mua vài quả táo.|Would you like some water?|Bạn uống chút nước không?
+time|n||thời gian|What time is it?|Mấy giờ rồi?|We have a lot of time.|Chúng ta có nhiều thời gian.
+people|n||mọi người, người ta|Many people live here.|Nhiều người sống ở đây.|The people were very kind.|Mọi người rất tốt bụng.
+thing|n||thứ, điều|What is that thing?|Cái thứ đó là gì?|The best thing is the food.|Điều tuyệt nhất là đồ ăn.
+way|n||cách, đường đi|Is this the right way?|Đây có phải đường đúng không?|There is a better way to do it.|Có cách làm tốt hơn.
+year|n||năm|I moved here last year.|Tôi chuyển đến đây năm ngoái.|A year has twelve months.|Một năm có mười hai tháng.
+day|n||ngày|Have a nice day!|Chúc một ngày tốt lành!|It rained all day.|Trời mưa cả ngày.
+week|n||tuần|See you next week.|Hẹn gặp bạn tuần sau.|I go to the gym twice a week.|Tôi đi tập hai lần một tuần.
+problem|n||vấn đề khó|We have a small problem.|Chúng ta có một vấn đề nhỏ.|No problem, I can fix it.|Không sao, tôi sửa được.
+question|n|❓|câu hỏi|That is a good question.|Đó là một câu hỏi hay.|He did not answer my question.|Anh ấy không trả lời câu hỏi của tôi.
+number|n|🔢|con số, số|What is your phone number?|Số điện thoại của bạn là gì?|Pick a number from one to ten.|Chọn một số từ một đến mười.
+good|adj||tốt, giỏi|This is a good book.|Đây là một cuốn sách hay.|She is good at math.|Cô ấy giỏi toán.
+right|adj||đúng, bên phải|You are right about that.|Bạn nói đúng về chuyện đó.|Turn right at the corner.|Rẽ phải ở góc đường.
+little|adj||nhỏ bé, một chút|I speak a little English.|Tôi nói được một chút tiếng Anh.|They have a little dog.|Họ có một chú chó nhỏ.
+different|adj||khác, khác nhau|We have different ideas.|Chúng ta có ý kiến khác nhau.|This one looks different.|Cái này trông khác.
+sure|adj||chắc chắn|Are you sure about this?|Bạn chắc về việc này chứ?|I am not sure where he is.|Tôi không chắc anh ấy ở đâu.
+long|adj||dài, lâu|She has long hair.|Cô ấy có mái tóc dài.|It was a long day.|Đó là một ngày dài.
+nice|adj||dễ chịu, tử tế|Your new house is nice.|Nhà mới của bạn đẹp đấy.|He was nice to me.|Anh ấy tử tế với tôi.
+old|adj||già, cũ|This is an old photo.|Đây là một bức ảnh cũ.|How old are you?|Bạn bao nhiêu tuổi?
+same|adj||giống nhau, cùng|We go to the same school.|Chúng tôi học cùng trường.|Your answer is the same as mine.|Câu trả lời của bạn giống của tôi.
+last|adj||cuối cùng, vừa qua|I saw him last night.|Tôi gặp anh ấy tối qua.|This is the last bus.|Đây là chuyến xe buýt cuối.
+next|adj||kế tiếp|The next train is at six.|Chuyến tàu tiếp theo lúc sáu giờ.|Who is next?|Ai tiếp theo?
+first|adj|🥇|đầu tiên|This is my first job.|Đây là công việc đầu tiên của tôi.|Take the first street on the left.|Rẽ vào con đường đầu tiên bên trái.
+really|adv||thật sự|I really like this song.|Tôi thật sự thích bài này.|Is it really true?|Có thật không?
+actually|adv||thực ra|Actually, I changed my mind.|Thực ra tôi đổi ý rồi.|It is actually very easy.|Thực ra nó rất dễ.
+probably|adv||có lẽ, chắc là|I will probably be late.|Chắc là tôi sẽ đến muộn.|He is probably at home.|Có lẽ anh ấy ở nhà.
+still|adv||vẫn, vẫn còn|Are you still at work?|Bạn vẫn ở chỗ làm à?|I still remember that day.|Tôi vẫn nhớ ngày đó.
+even|adv||thậm chí, ngay cả|Even my dad liked it.|Ngay cả bố tôi cũng thích.|He did not even say hello.|Anh ấy thậm chí không chào.
+again|adv||lại, lần nữa|Can you say that again?|Bạn nói lại được không?|It is raining again.|Trời lại mưa.
+always|adv||luôn luôn|She is always on time.|Cô ấy luôn đúng giờ.|I always lock the door.|Tôi luôn khóa cửa.
+never|adv||không bao giờ|I never drink coffee at night.|Tôi không bao giờ uống cà phê buổi tối.|He has never been to Hanoi.|Anh ấy chưa bao giờ đến Hà Nội.
+also|adv||cũng, ngoài ra|My wife also works here.|Vợ tôi cũng làm ở đây.|He also speaks French.|Anh ấy còn nói tiếng Pháp.
+maybe|adv||có thể, biết đâu|Maybe we can meet tomorrow.|Có thể mai mình gặp nhau.|Maybe he forgot.|Biết đâu anh ấy quên.
+already|adv||đã rồi|I have already eaten.|Tôi ăn rồi.|It is already ten o'clock.|Đã mười giờ rồi.
+quite|adv||khá là|The test was quite hard.|Bài kiểm tra khá khó.|It is quite cold today.|Hôm nay khá lạnh.
+because|conj||bởi vì|I stayed home because it rained.|Tôi ở nhà vì trời mưa.|She is happy because she won.|Cô ấy vui vì đã thắng.
+before|prep||trước khi|Wash your hands before dinner.|Rửa tay trước bữa tối.|Call me before you leave.|Gọi tôi trước khi bạn đi.
+after|prep||sau khi|We went home after the movie.|Chúng tôi về nhà sau khi xem phim.|What do you do after work?|Bạn làm gì sau giờ làm?
+through|prep||xuyên qua|We walked through the park.|Chúng tôi đi bộ xuyên qua công viên.|The light came through the window.|Ánh sáng chiếu qua cửa sổ.
+around|prep||xung quanh, khoảng|There are trees around the house.|Có cây xung quanh nhà.|I get up around six.|Tôi dậy khoảng sáu giờ.
+without|prep||mà không có|I drink tea without sugar.|Tôi uống trà không đường.|Don't go without me.|Đừng đi mà không có tôi.
+though|conj||mặc dù|I like it, though it is old.|Tôi thích nó, dù nó cũ.|He came, though he was sick.|Anh ấy vẫn đến dù bị ốm.
+if|conj||nếu|Call me if you need help.|Gọi tôi nếu bạn cần giúp.|If it rains, we stay home.|Nếu trời mưa, ta ở nhà.
+when|conj||khi, khi nào|When is your birthday?|Sinh nhật bạn khi nào?|I was happy when I saw you.|Tôi vui khi gặp bạn.
+where|adv||ở đâu|Where do you live?|Bạn sống ở đâu?|I know where he works.|Tôi biết anh ấy làm ở đâu.
+why|adv||tại sao|Why are you laughing?|Sao bạn cười?|I don't know why she left.|Tôi không biết tại sao cô ấy đi.
+which|det||cái nào|Which color do you like?|Bạn thích màu nào?|Which bus goes to the airport?|Xe buýt nào đi sân bay?
+feel|v||cảm thấy|I feel much better today.|Hôm nay tôi thấy khỏe hơn nhiều.|How do you feel now?|Giờ bạn cảm thấy thế nào?
+happen|v||xảy ra|What will happen next?|Chuyện gì sẽ xảy ra tiếp?|Accidents happen every day.|Tai nạn xảy ra mỗi ngày.
+keep|v||giữ, tiếp tục|You can keep the change.|Bạn cứ giữ tiền thừa.|Keep going, you are almost there.|Cứ tiếp tục, sắp tới rồi.
+read|v|📖|đọc|I read before bed.|Tôi đọc sách trước khi ngủ.|Can you read this sign?|Bạn đọc được biển này không?
+leave|v||rời đi, để lại|We leave at noon.|Chúng tôi rời đi lúc trưa.|Leave your shoes outside.|Để giày ở ngoài.
+thank|v|🙏|cảm ơn|I want to thank you all.|Tôi muốn cảm ơn tất cả các bạn.|Thank you for waiting.|Cảm ơn bạn đã đợi.
+meet|v||gặp gỡ|Let's meet at the station.|Gặp nhau ở nhà ga nhé.|Nice to meet you.|Rất vui được gặp bạn.
+hear|v||nghe thấy|Can you hear me?|Bạn nghe thấy tôi không?|I hear music next door.|Tôi nghe thấy tiếng nhạc nhà bên.
+remember|v||nhớ, ghi nhớ|I remember your face.|Tôi nhớ gương mặt bạn.|Remember to call your mother.|Nhớ gọi cho mẹ nhé.
+change|v||thay đổi|I need to change my clothes.|Tôi cần thay quần áo.|Plans change all the time.|Kế hoạch thay đổi liên tục.
+live|v||sống|We live near the sea.|Chúng tôi sống gần biển.|Fish live in water.|Cá sống dưới nước.
+move|v||di chuyển, chuyển nhà|Please move your car.|Làm ơn dời xe của bạn.|They will move to Hue.|Họ sẽ chuyển đến Huế.
+play|v||chơi|The children play outside.|Bọn trẻ chơi ở ngoài.|Can you play the guitar?|Bạn chơi được ghi-ta không?
+seem|v||có vẻ như|You seem worried.|Bạn có vẻ lo lắng.|They seem like nice people.|Họ có vẻ là người tốt.
+help|v|🆘|giúp đỡ|Can you help me?|Bạn giúp tôi được không?|I help my son with homework.|Tôi giúp con trai làm bài.
+guess|v||đoán|Guess how old I am.|Đoán xem tôi bao nhiêu tuổi.|I guess you are right.|Tôi đoán là bạn đúng.
+sit|v||ngồi|Sit next to me.|Ngồi cạnh tôi đi.|The cats sit by the window.|Mấy con mèo ngồi cạnh cửa sổ.
+bring|v||mang đến|Bring your own lunch.|Hãy mang theo bữa trưa.|Can you bring me a chair?|Bạn mang cho tôi cái ghế được không?
+show|v||cho xem, chỉ|Show me your photos.|Cho tôi xem ảnh của bạn.|I will show you the way.|Tôi sẽ chỉ đường cho bạn.
+suppose|v||cho là, giả sử|I suppose he is busy.|Tôi cho là anh ấy bận.|Suppose we win, what then?|Giả sử ta thắng thì sao?
+understand|v||hiểu|I don't understand this word.|Tôi không hiểu từ này.|Do you understand me?|Bạn có hiểu tôi không?
+believe|v||tin|I believe you.|Tôi tin bạn.|Do you believe in luck?|Bạn có tin vào may mắn không?
+turn|v||xoay, rẽ|Turn left at the bank.|Rẽ trái ở ngân hàng.|Please turn the page.|Hãy lật trang.
+watch|v|📺|xem, theo dõi|We watch TV after dinner.|Chúng tôi xem TV sau bữa tối.|Watch the baby for a minute.|Trông em bé một phút nhé.
+send|v|📤|gửi|Send me a message.|Gửi tin nhắn cho tôi.|I will send it by post.|Tôi sẽ gửi nó qua bưu điện.
+care|v||quan tâm, chăm sóc|I care about my family.|Tôi quan tâm đến gia đình.|Nurses care for sick people.|Y tá chăm sóc người bệnh.
+pick|v||chọn, nhặt, hái|Pick any color you like.|Chọn màu nào bạn thích.|I will pick you up at five.|Tôi sẽ đón bạn lúc năm giờ.
+hope|v||hy vọng|I hope you feel better.|Tôi mong bạn khỏe hơn.|We hope to see you soon.|Chúng tôi hy vọng sớm gặp bạn.
+end|n|🔚|phần cuối, kết thúc|I cried at the end of the movie.|Tôi khóc ở cuối phim.|This is the end of the road.|Đây là cuối con đường.
+place|n|📍|nơi, địa điểm|This is a quiet place.|Đây là một nơi yên tĩnh.|Is there a place to sit?|Có chỗ nào ngồi không?
+home|n|🏠|nhà, tổ ấm|I left my phone at home.|Tôi để quên điện thoại ở nhà.|Welcome to our home.|Chào mừng đến nhà chúng tôi.
+part|n||phần|This is the best part.|Đây là phần hay nhất.|Which part do you like?|Bạn thích phần nào?
+kid|n|🧒|đứa trẻ|The kid is hungry.|Đứa trẻ đói bụng.|I loved this game as a kid.|Hồi nhỏ tôi mê trò này.
+interest|n||sự quan tâm, lãi suất|He has no interest in sports.|Anh ấy không quan tâm thể thao.|The bank pays low interest.|Ngân hàng trả lãi thấp.
+fact|n||sự thật|That is a strange fact.|Đó là một sự thật lạ.|In fact, I live next door.|Thực tế là tôi sống ngay bên cạnh.
+job|n|💼|công việc, việc làm|I love my job.|Tôi yêu công việc của mình.|She is looking for a job.|Cô ấy đang tìm việc.
+man|n|👨|người đàn ông|That man is my uncle.|Người đàn ông đó là chú tôi.|An old man sat beside me.|Một ông lão ngồi cạnh tôi.
+area|n||khu vực|This area is very safe.|Khu vực này rất an toàn.|Smoking is not allowed in this area.|Không được hút thuốc ở khu vực này.
+half|n|🌗|một nửa|I ate half of the cake.|Tôi ăn một nửa cái bánh.|Half the class was sick.|Nửa lớp bị ốm.
+minute|n|⏱️|phút|Wait a minute, please.|Làm ơn đợi một phút.|The bus leaves in one minute.|Xe buýt chạy trong một phút nữa.
+name|n|📛|tên|My name is Lan.|Tên tôi là Lan.|What is the name of this street?|Con đường này tên gì?
+word|n|🔤|từ, lời|How do you spell this word?|Từ này đánh vần thế nào?|I learned a new word today.|Hôm nay tôi học một từ mới.
+month|n|🗓️|tháng|My rent is due this month.|Tháng này tôi phải trả tiền nhà.|She will be back next month.|Tháng sau cô ấy sẽ về.
+idea|n|💡|ý tưởng|That is a great idea.|Ý tưởng tuyệt đấy.|I have no idea.|Tôi không biết gì cả.
+side|n||phía, bên|Drive on the right side.|Lái xe bên phải.|The shop is on the other side.|Cửa hàng ở phía bên kia.
+item|n||món đồ, mục|Each item costs one dollar.|Mỗi món giá một đô.|Read the first item on the list.|Đọc mục đầu tiên trong danh sách.
+great|adj||tuyệt vời|We had a great time.|Chúng tôi đã rất vui.|You did a great job.|Bạn làm tốt lắm.
+own|adj||của riêng|I have my own room.|Tôi có phòng riêng.|She started her own company.|Cô ấy lập công ty riêng.
+bad|adj|👎|xấu, tệ|I had a bad dream.|Tôi gặp ác mộng.|Too much sugar is bad for you.|Quá nhiều đường không tốt.
+round|adj|⭕|tròn|We sat at a round table.|Chúng tôi ngồi ở bàn tròn.|The ball is round.|Quả bóng hình tròn.
+whole|adj||toàn bộ, nguyên|He ate the whole pizza.|Anh ấy ăn hết cả cái pizza.|I waited the whole morning.|Tôi đợi suốt cả buổi sáng.
+important|adj|❗|quan trọng|This meeting is important.|Cuộc họp này quan trọng.|Sleep is important for children.|Giấc ngủ quan trọng với trẻ em.
+late|adj||muộn, trễ|Sorry I am late.|Xin lỗi tôi đến muộn.|We had a late dinner.|Chúng tôi ăn tối muộn.
+able|adj||có thể, có khả năng|I am able to drive.|Tôi có thể lái xe.|Will you be able to come?|Bạn có thể đến không?
+sorry|adj||xin lỗi, lấy làm tiếc|I am sorry for the noise.|Xin lỗi vì tiếng ồn.|We are sorry to hear that.|Chúng tôi rất tiếc khi nghe vậy.
+far|adj||xa|Is the station far from here?|Nhà ga có xa đây không?|My office is not far.|Văn phòng tôi không xa.
+clear|adj||rõ ràng, trong|The water is very clear.|Nước rất trong.|Is that clear to everyone?|Mọi người rõ cả chưa?
+pretty|adj||xinh, khá là|What a pretty garden!|Khu vườn xinh quá!|The food is pretty good.|Đồ ăn khá ngon.
+both|det||cả hai|Both answers are correct.|Cả hai câu trả lời đều đúng.|I like both of them.|Tôi thích cả hai.
+enough|det||đủ|We have enough food.|Chúng ta có đủ đồ ăn.|Is this room big enough?|Phòng này đủ rộng không?
+another|det||một cái khác, thêm một|Can I have another cup?|Cho tôi thêm một cốc nhé?|Let's try another way.|Thử cách khác đi.
+few|det||một vài, ít|I have a few questions.|Tôi có vài câu hỏi.|Few people know this place.|Ít người biết nơi này.
+every|det||mỗi, mọi|Every child needs love.|Mọi đứa trẻ đều cần tình yêu.|I run every morning.|Tôi chạy bộ mỗi sáng.
+most|det||hầu hết, nhất|Most people like music.|Hầu hết mọi người thích âm nhạc.|This is the most famous dish.|Đây là món nổi tiếng nhất.
+today|adv||hôm nay|What are you doing today?|Hôm nay bạn làm gì?|Today is Monday.|Hôm nay là thứ Hai.
+tomorrow|adv||ngày mai|I will do it tomorrow.|Mai tôi sẽ làm.|Tomorrow is a new day.|Ngày mai là một ngày mới.
+yesterday|adv||hôm qua|I met her yesterday.|Tôi gặp cô ấy hôm qua.|Yesterday was my day off.|Hôm qua là ngày nghỉ của tôi.
+away|adv||cách xa, đi khỏi|Go away and let me sleep.|Đi chỗ khác cho tôi ngủ.|The beach is ten minutes away.|Bãi biển cách đây mười phút.
+everything|pron||mọi thứ|Everything is ready.|Mọi thứ đã sẵn sàng.|Thank you for everything.|Cảm ơn vì tất cả.
+nothing|pron||không có gì|There is nothing in the box.|Không có gì trong hộp.|Nothing is wrong.|Không có gì sai cả.
+something|pron||cái gì đó|I want something cold to drink.|Tôi muốn uống gì đó lạnh.|Something smells good.|Có gì đó thơm quá.
+someone|pron||ai đó|Someone is at the door.|Có ai đó ở cửa.|I need someone to help me.|Tôi cần ai đó giúp.
+between|prep||ở giữa|The shop is between two banks.|Cửa hàng nằm giữa hai ngân hàng.|This is between you and me.|Chuyện này chỉ giữa bạn và tôi.
+until|prep||cho đến khi|Wait until I come back.|Đợi đến khi tôi quay lại.|I work until six.|Tôi làm đến sáu giờ.
+since|prep||kể từ khi|I have lived here since May.|Tôi sống ở đây từ tháng Năm.|She has been ill since Monday.|Cô ấy ốm từ thứ Hai.
+under|prep||ở dưới|The cat is under the bed.|Con mèo ở dưới gầm giường.|Children under five eat free.|Trẻ dưới năm tuổi ăn miễn phí.
