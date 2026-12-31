@@ -9,6 +9,8 @@ import { daily, latest, snapshot } from './backup.mjs'
 import { cert } from './cert.mjs'
 import { ipaOf } from '../content/ipa.mjs'
 import { speak, stopTts } from './tts.mjs'
+import { canListen, listen, stopStt, warmStt } from './stt.mjs'
+import { compare } from './compare.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const PORT = Number(process.env.PORT || 4400)
@@ -85,7 +87,8 @@ const api = {
   // Luyện nghe phân biệt và luyện nói: chỉ cộng điểm ngày, không đụng lịch ôn từ
   'POST /api/practice': b => { const p = who(b.profile); q.putDay.run(p.id, dayKey(), b.correct ? 1 : 0, 0, 0); return summary(p) },
   'GET /api/pairs': () => pairs,
-  'GET /api/info': () => ({ tls: tls ? TLS_PORT : null, backup: latest(BACKUP) }),
+  'GET /api/info': () => ({ tls: tls ? TLS_PORT : null, backup: latest(BACKUP), listen: canListen() }),
+  'POST /api/listen/warm': () => { warmStt(); return {} },
   'POST /api/best': b => { q.putBest.run(who(b.profile).id, text(b.game, 20, 'Game'), Math.max(0, b.score | 0), Math.max(0, b.wpm | 0)); return {} },
   'POST /api/custom': b => {
     const title = text(b.title, 60, 'Tên bộ từ')
@@ -116,6 +119,13 @@ async function body(req) {
   let s = ''; for await (const c of req) { s += c; if (s.length > 200_000) throw new Bad('Nội dung quá dài', 413) }
   try { return JSON.parse(s) ?? {} } catch { throw new Bad('JSON không hợp lệ') }
 }
+async function sound(req) {
+  if (!/^audio\//.test(req.headers['content-type'] || '')) throw new Bad('Cần gửi bản ghi âm', 415)
+  const a = []; let n = 0
+  for await (const c of req) { n += c.length; if (n > 3_000_000) throw new Bad('Bản ghi âm quá dài', 413); a.push(c) }
+  if (!n) throw new Bad('Bản ghi âm trống')
+  return Buffer.concat(a)
+}
 const pub = path.join(root, 'public')
 const handler = async (req, res) => {
   const json = (code, o) => { res.writeHead(code, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(JSON.stringify(o)) }
@@ -125,6 +135,13 @@ const handler = async (req, res) => {
     if (req.method === 'GET' && url.pathname === '/api/backup') {
       const f = snapshot(db, path.join(os.tmpdir(), `vo-tu-vung-${process.pid}-${Date.now()}.db`)), data = fs.readFileSync(f); fs.rmSync(f)
       res.writeHead(200, { 'content-type': 'application/octet-stream', 'content-disposition': `attachment; filename="vo-tu-vung-${dayKey()}.db"`, 'cache-control': 'no-store' }); return res.end(data)
+    }
+    if (req.method === 'POST' && url.pathname === '/api/listen') {
+      const target = text(url.searchParams.get('t'), 200, 'Câu'), audio = await sound(req)
+      if (!canListen()) throw new Bad('Chưa cài phần nghe câu. Chạy npm run setup trên máy đang mở web.', 503)
+      const heard = await listen(audio)
+      if (heard === null) throw new Bad('Máy không nghe được bản ghi này. Hãy đọc lại.', 422)
+      return json(200, { heard, ...compare(target, heard) })
     }
     if (url.pathname === '/api/tts') { const f = await speak(text(url.searchParams.get('t'), 200, 'Câu')); return f ? sendFile(req, res, f, 'public, max-age=31536000') : json(503, { error: 'Chưa cài giọng đọc' }) }
     const file = path.join(pub, path.normalize(decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname)))
@@ -147,4 +164,4 @@ server.listen(PORT, HOST, () => {
   if (HOST === '0.0.0.0') for (const ip of ips) console.log(`  Máy khác/điện thoại cùng Wi-Fi:   http://${ip}:${PORT}\n  Luyện nói trên điện thoại:        https://${ip}:${TLS_PORT}`)
   console.log()
 })
-for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { stopTts(); server.close(); db.close(); process.exit(0) })
+for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { stopTts(); stopStt(); server.close(); db.close(); process.exit(0) })

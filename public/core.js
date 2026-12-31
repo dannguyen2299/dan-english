@@ -7,7 +7,7 @@ export const letters = s => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 
 export async function api(path, body) {
   let r
-  try { r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {}) }
+  try { r = await fetch('/api/' + path, body instanceof Blob ? { method: 'POST', headers: { 'content-type': body.type }, body } : body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {}) }
   catch { throw new Error('Mất kết nối với máy chủ. Kiểm tra máy đang chạy web và Wi-Fi.') }
   const j = await r.json()
   if (!r.ok) throw new Error(j.error || 'Có lỗi xảy ra')

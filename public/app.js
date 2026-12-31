@@ -1,10 +1,10 @@
 import { $, $$, esc, api, say, toast, shuffle, hush, music } from './core.js'
 import { drill, MODES } from './drill.js'
-import { ear, speaking } from './speak.js'
+import { ear, speaking, trace } from './speak.js'
 import { game, GAMES, LEVELS } from './game.js'
 
 const app = $('#app'), top = $('#top')
-let units = [], me = null, st = null, progress = new Map(), cleanup = null
+let units = [], canListen = false, me = null, st = null, progress = new Map(), cleanup = null
 const store = { get: k => { try { return localStorage.getItem(k) } catch { return null } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch {} } }
 const go = h => { if (location.hash === h) route(); else location.hash = h }
 const pool = () => units.flatMap(u => u.words)
@@ -15,7 +15,7 @@ const COVERS = ['#2b2f86', '#b3323c', '#1f6f54', '#a85b12', '#6a3b86', '#1b6b8f'
 const AVATARS = [['Bố', '1f468'], ['Mẹ', '1f469'], ['Con trai', '1f466'], ['Con gái', '1f467'], ['Ông', '1f474'], ['Bà', '1f475'], ['Mèo', '1f431'], ['Cáo', '1f98a']]
 const ava = (p, c = 'ava') => `<img class="${c}" src="/emoji/${/^[0-9a-f_]+$/.test(p.avatar) ? p.avatar : '1f431'}.svg" alt="">`
 
-async function load() { units = await api('units')
+async function load() { const [u, i] = await Promise.all([api('units'), api('info')]); units = u; canListen = i.listen
   // Từ cùng nghĩa (say/speak): cho biết chữ đầu để không bắt đoán mò, và không đưa vào làm đáp án nhiễu
   const by = new Map()
   for (const w of pool()) { w.keys = w.vi.replace(/\(.*?\)/g, '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean); for (const k of w.keys) by.set(k, (by.get(k) ?? 0) + 1) }
@@ -90,7 +90,7 @@ function unitPage(id) {
   const u = units.find(u => u.id === id); if (!u) return go('#/units')
   header('units')
   app.innerHTML = `<p class="crumb"><a href="#/units">Bộ từ</a> / ${esc(u.level)}</p><h1>${esc(u.title)}</h1><p class="sub">${learned(u)}/${u.words.length} từ đã nhớ</p>
-  <div class="modes">${Object.entries(MODES).filter(([, m]) => u.words.some(m.ok)).map(([k, m], i) => `<a class="${i ? '' : 'first'}" href="#/play/${u.id}/${k}"><b>${m.name}</b><span>${m.desc}</span></a>`).join('')}<a href="#/say/${u.id}"><b>Đọc theo mẫu</b><span>Ghi âm rồi so với giọng mẫu</span></a></div>
+  <div class="modes">${Object.entries(MODES).filter(([, m]) => u.words.some(m.ok)).map(([k, m], i) => `<a class="${i ? '' : 'first'}" href="#/play/${u.id}/${k}"><b>${m.name}</b><span>${m.desc}</span></a>`).join('')}<a href="#/say/${u.id}"><b>Đọc theo mẫu</b><span>${canListen ? 'Đọc từng từ, máy tự chấm' : 'Ghi âm rồi so với giọng mẫu'}</span></a>${canListen && u.words.some(w => w.ex) ? `<a href="#/read/${u.id}"><b>Đọc cả câu</b><span>Đọc từng câu, máy tự chấm</span></a>` : ''}</div>
   <h2>Chơi với bài này</h2>${gameLinks(u.id)}<h2>Các từ trong bài</h2><p class="sub">Chạm vào hình hoặc câu để nghe.</p>${list(u.words)}${u.custom ? '<p><button class="danger" id="del">Xóa bộ từ này</button></p>' : ''}`
   bindList(); bindLevels()
   if (u.custom) $('#del').onclick = async () => { if (!confirm(`Xóa bộ "${u.title}" và tiến độ của cả nhà với bộ này?`)) return; try { await api('custom/delete', { id: u.id }); await load(); go('#/units') } catch (e) { toast(e.message) } }
@@ -135,29 +135,43 @@ async function result({ set, mode, back, u, missed, head, line, stamp }) {
 // ---------- Luyện nói
 async function speakPage() {
   header('speak'); const [gs, info] = await Promise.all([api('pairs'), api('info')])
-  const known = pool().filter(w => box(w)).length
-  app.innerHTML = `<h1>Luyện nghe và nói</h1><h2>Đọc theo mẫu</h2><p class="sub">Nghe mẫu, đọc lại, rồi nghe hai giọng cạnh nhau. Bản ghi chỉ nằm trên máy bạn và mất khi sang từ khác.</p>
-    ${window.isSecureContext ? `<a class="btn primary" href="#/say/${known >= 5 ? 'known' : (nextUnit() ?? units[0]).id}">${known >= 5 ? 'Đọc những từ đã gặp' : 'Bắt đầu đọc'}</a>` : needTls(info)}
-    <h2>Nghe phân biệt cặp từ dễ nhầm</h2><p class="sub">Phân biệt được bằng tai thì đọc mới đúng được.</p><div class="modes">${gs.map(g => `<a href="#/ear/${g.id}"><b>${esc(g.title)}</b><span>${g.pairs.slice(0, 2).map(p => p.map(w => esc(w.en)).join(' / ')).join(', ')}</span></a>`).join('')}</div>`
+  const known = pool().filter(w => box(w)), set = known.length >= 5 ? 'known' : (nextUnit() ?? units[0]).id, from = known.length >= 5 ? known : units.find(u => u.id === set).words
+  const w = shuffle(from.filter(w => w.ex && w.img))[0] ?? units[0].words[0]
+  app.innerHTML = `<section class="today talk"><div><h1>Đọc to lên nào!</h1>${!window.isSecureContext ? needTls(info)
+    : canListen ? `<p>Bạn đọc, máy nghe rồi chấm ngay như thầy cô chấm vở.</p><a class="btn primary" href="#/read/${set}">Đọc cả câu</a><a class="btn" href="#/say/${set}">Đọc từng từ</a><p class="sub">Bản ghi chỉ gửi tới máy đang chạy web trong nhà và bị xóa ngay sau khi chấm.</p>`
+      : `<p>Nghe mẫu, đọc lại, rồi so hai giọng cạnh nhau.</p><a class="btn primary" href="#/say/${set}">Đọc từng từ</a>`}</div>
+    <button class="try" id="try" aria-label="Nghe câu mẫu: ${esc(w.ex)}">${w.img ? `<img src="${w.img}" alt="">` : ''}<span class="said" lang="en">${esc(w.ex)}</span><canvas></canvas><small>Chạm để nghe</small></button></section>
+    <h2>Tai ai thính?</h2><p class="sub">Nghe rồi chọn đúng từ trong cặp dễ nhầm. Phân biệt được bằng tai thì đọc mới đúng được.</p><div class="duels">${gs.map(g => { const [a, b] = g.pairs[0]; return `<a href="#/ear/${g.id}"><b lang="en">${esc(a.en)} <i>hay</i> ${esc(b.en)}?</b><span>${esc(g.title)}</span></a>` }).join('')}</div>`
+  $('#try').onclick = () => say(w.ex); trace($('#try canvas'), w.ex)
 }
 const needTls = info => info.tls ? `<p>Trình duyệt chỉ cho dùng micro qua địa chỉ bảo mật. Lần đầu máy sẽ cảnh báo vì chứng chỉ do nhà mình tự tạo: chọn Nâng cao rồi Tiếp tục.</p><a class="btn primary" href="https://${location.hostname}:${info.tls}/#/speak">Mở bản dùng được micro</a>` : '<p>Phần ghi âm chỉ dùng được trên chính máy đang chạy web, tại địa chỉ localhost.</p>'
 const practice = correct => { const p = api('practice', { profile: me.id, correct }).then(r => { me = r }).catch(e => toast(e.message)).finally(() => pending.delete(p)); pending.add(p) }
 async function earPage(id) {
   const g = (await api('pairs')).find(g => g.id === +id); if (!g) return go('#/speak')
   document.body.classList.add('playing'); header(); music.stop()
-  cleanup = ear(app, { group: g, onExit: () => go('#/speak'), onAnswer: practice, onEnd: r => done(r.missed.length ? 'Xong một lượt' : 'Tai bạn thính lắm', `Nghe đúng ngay ${r.total - r.missed.length} trên ${r.total} lượt.${r.missed.length ? ' Cặp hay nhầm: ' + r.missed.map(p => p.map(w => w.en).join(' / ')).join(', ') + '. ' + g.tip : ''}`, g.id % 8 + 1) })
-  const done = (h, line, nx) => finishSpeak(h, line, `#/ear/${nx}`, 'Nhóm tiếp theo')
+  cleanup = ear(app, { group: g, onExit: () => go('#/speak'), onAnswer: practice, onEnd: r => done(r.missed.length ? 'Xong một lượt' : 'Tai bạn thính lắm', `Nghe đúng ngay ${r.total - r.missed.length} trên ${r.total} lượt.${r.missed.length ? ' Cặp hay nhầm: ' + r.missed.map(p => p.map(w => w.en).join(' / ')).join(', ') + '. ' + g.tip : ''}`, g.id % 8 + 1, praise(r)) })
+  const done = (h, line, nx, stamp) => finishSpeak(h, line, `#/ear/${nx}`, 'Nhóm tiếp theo', [], stamp)
 }
 async function sayPage(set) {
   if (!window.isSecureContext) return go('#/speak')
   const u = units.find(u => u.id === set), words = u ? u.words : shuffle(pool().filter(w => box(w))).slice(0, 12)
   if (!words.length) return go('#/speak')
   document.body.classList.add('playing'); header(); music.stop()
-  cleanup = speaking(app, { words, onExit: () => go(u ? '#/unit/' + u.id : '#/speak'), onAnswer: practice, onEnd: r => finishSpeak('Đọc xong một lượt', `Bạn thấy giống mẫu ${r.total - r.missed.length} trên ${r.total} từ.`, u ? '#/unit/' + u.id : '#/speak', u ? 'Về bài học' : 'Về luyện nói', r.missed) })
+  if (canListen) api('listen/warm', {}).catch(() => {})
+  cleanup = speaking(app, { words, grade: canListen, onExit: () => go(u ? '#/unit/' + u.id : '#/speak'), onAnswer: practice, onEnd: r => finishSpeak('Đọc xong một lượt', `Đọc đúng ngay lần đầu ${r.total - r.missed.length} trên ${r.total} từ.`, u ? '#/unit/' + u.id : '#/speak', u ? 'Về bài học' : 'Về luyện nói', r.missed, praise(r)) })
 }
-async function finishSpeak(h, line, href, label, missed = []) {
+async function readPage(set) {
+  if (!window.isSecureContext || !canListen) return go('#/speak')
+  const u = units.find(u => u.id === set), words = (u ? u.words : shuffle(pool().filter(w => box(w)))).filter(w => w.ex).slice(0, u ? 200 : 10)
+  if (!words.length) return go('#/speak')
+  api('listen/warm', {}).catch(() => {})
+  document.body.classList.add('playing'); header(); music.stop()
+  cleanup = speaking(app, { words, whole: true, grade: true, onExit: () => go(u ? '#/unit/' + u.id : '#/speak'), onAnswer: practice, onEnd: r => finishSpeak('Đọc xong một lượt', `Đọc đúng ngay lần đầu ${r.total - r.missed.length} trên ${r.total} câu.`, u ? '#/unit/' + u.id : '#/speak', u ? 'Về bài học' : 'Về luyện nói', r.missed, praise(r)) })
+}
+const praise = r => { const k = 1 - r.missed.length / r.total; return k === 1 ? 'Giỏi' : k >= .7 ? 'Khá' : '' }
+async function finishSpeak(h, line, href, label, missed = [], stamp = '') {
   await Promise.allSettled([...pending]); cleanup?.(); cleanup = null; document.body.classList.remove('playing'); header('speak'); music.play('menu')
-  app.innerHTML = `<section class="result"><h1>${h}</h1><p>${esc(line)}</p><p class="sub">Hôm nay: ${me.xpToday}/${me.goal} điểm</p>${bar(me.xpToday, me.goal)}<div class="row"><a class="btn primary" href="${href}">${label}</a><button id="redo">Làm lại</button></div>${missed.length ? `<h2>Từ cần đọc lại</h2>${list(missed)}` : ''}</section>`
+  app.innerHTML = `<section class="result">${stamp ? `<div class="stamp" aria-label="Lời phê: ${stamp}">${stamp}</div>` : ''}<h1>${h}</h1><p>${esc(line)}</p><p class="sub">Hôm nay: ${me.xpToday}/${me.goal} điểm</p>${bar(me.xpToday, me.goal)}<div class="row"><a class="btn primary" href="${href}">${label}</a><button id="redo">Làm lại</button></div>${missed.length ? `<h2>Từ cần đọc lại</h2>${list(missed)}` : ''}</section>`
   bindList(); $('#redo').onclick = route
 }
 
@@ -191,10 +205,10 @@ const route = () => routing = routing.then(render)
 async function render() {
   cleanup?.(); cleanup = null; hush(); document.body.classList.remove('playing'); scrollTo(0, 0)
   const [, page, a, b] = location.hash.split('/')
-  if (!['play', 'ear', 'say'].includes(page)) music.play('menu')
+  if (!['play', 'ear', 'say', 'read'].includes(page)) music.play('menu')
   try {
     if (!me && page !== 'who') { const id = +store.get('me'), p = id && (await api('profiles')).find(p => p.id === id); if (!p) return go('#/who'); me = p; await refresh() }
-    await ({ who: whoPage, units: unitsPage, unit: () => unitPage(a), play: () => playPage(a, b), speak: speakPage, ear: () => earPage(a), say: () => sayPage(a), progress: progressPage, add: addPage }[page] ?? homePage)()
+    await ({ who: whoPage, units: unitsPage, unit: () => unitPage(a), play: () => playPage(a, b), speak: speakPage, ear: () => earPage(a), say: () => sayPage(a), read: () => readPage(a), progress: progressPage, add: addPage }[page] ?? homePage)()
   } catch (e) { app.innerHTML = `<h1>Chưa tải được trang</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">Thử lại</button>` }
 }
 addEventListener('hashchange', route)

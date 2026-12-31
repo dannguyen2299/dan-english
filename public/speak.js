@@ -1,4 +1,4 @@
-import { $, $$, esc, shuffle, wait, say, hush, preload, blip, audioCtx } from './core.js'
+import { $, $$, api, esc, shuffle, wait, say, hush, preload, blip, audioCtx } from './core.js'
 
 // ---------- Nghe phân biệt cặp từ
 export function ear(root, { group, onExit, onAnswer, onEnd }) {
@@ -41,7 +41,22 @@ export function ear(root, { group, onExit, onAnswer, onEnd }) {
   return () => { alive = false; hush(); removeEventListener('keydown', key) }
 }
 
-// ---------- Đọc theo mẫu: ghi âm rồi nghe so sánh. Âm thanh chỉ nằm trong trình duyệt, không gửi đi đâu.
+/** Tự dừng ghi khi người học đã đọc xong. Chờ lâu hơn khi chưa đọc đủ dài so với giọng mẫu (enough, ms), hoặc khi người đọc đã ngừng giữa câu, vì trẻ hay đọc từng từ một. Trả về hàm hủy. */
+function onSilence(stream, stop, { hold, enough, onLevel }) {
+  const c = audioCtx(), node = c.createMediaStreamSource(stream), an = c.createAnalyser(), d = new Float32Array(an.fftSize = 2048)
+  node.connect(an)
+  let floor = Infinity, spoke = 0, last = 0, slow = false, begin = performance.now()
+  const end = () => { clearInterval(t); node.disconnect() }
+  const t = setInterval(() => {
+    an.getFloatTimeDomainData(d); let s = 0; for (const v of d) s += v * v
+    const lv = Math.sqrt(s / d.length), now = performance.now(); onLevel(lv); floor = Math.min(floor, Math.max(lv, .002))
+    if (lv > Math.max(.012, floor * 3)) { if (spoke >= 2 && now - last > 500) slow = true; spoke++; last = now }
+    else if (spoke >= 2 ? now - last > (enough && (slow || spoke * 60 < enough) ? 2800 : hold) : now - begin > 7000) { end(); stop() }
+  }, 60)
+  return end
+}
+
+// ---------- Luyện đọc: ghi âm, máy chấm có nghe ra đúng từ không, rồi nghe so sánh. Bản ghi chỉ gửi tới máy chủ trong nhà và bị xóa ngay.
 const HARD = { s: 's', z: 'z', t: 't', d: 'd', k: 'k', ɡ: 'g', p: 'p', b: 'b', ʃ: 'sh', ʒ: 'zh', θ: 'th', ð: 'th', f: 'f', v: 'v', l: 'l' }
 export function finalTip(ipa) {
   const s = ipa.replace(/\//g, ''), m = /([^aeiouɑɔəɪʊæʌɜˈˌ ]+)$/.exec(s)
@@ -63,12 +78,20 @@ function wave(cv, t, color, span) {
   const a = Math.round(t.from * 100), n = Math.round(span * 100), w = r.width / n
   for (let i = 0; i < n; i++) { const v = t.lv[a + i]; if (v === undefined || a + i > t.to * 100) break; const h = Math.max(2, v / (t.max || 1) * (r.height - 6)); c.fillRect(i * w, (r.height - h) / 2, Math.max(1, w - 1), h) }
 }
-export function speaking(root, { words, onExit, onAnswer, onEnd }) {
-  const queue = [...words], total = queue.length, missed = []
-  let done = 0, alive = true, rec = null, stream = null, src = null
-  root.innerHTML = `<section class="drill"><div class="bar"><button class="quiet" id="exit">Thoát</button><div class="meter"><span></span></div><span class="count"></span></div><div class="card" id="card"></div></section>`
+/** Số mili giây thật sự có tiếng, không tính khoảng lặng. */
+const voiced = t => t.lv.filter(v => v > t.max * .07).length * 10
+const ink = n => getComputedStyle(document.documentElement).getPropertyValue(n)
+const sound = async t => { const r = await fetch('/api/tts?t=' + encodeURIComponent(t)); if (!r.ok) throw new Error('Chưa có giọng mẫu'); return audioCtx().decodeAudioData(await r.arrayBuffer()) }
+/** Vẽ đường mực của giọng mẫu, dùng ở trang chính của mục Luyện nói. */
+export async function trace(cv, text) { try { const t = trim(await sound(text)); if (cv.isConnected) wave(cv, t, ink('--ink'), Math.max(.3, t.to - t.from)) } catch { cv.remove() } }
+
+/** Đọc từng từ, hoặc cả câu khi whole = true. */
+export function speaking(root, { words, whole, grade, onExit, onAnswer, onEnd }) {
+  const queue = [...words], total = queue.length, missed = [], later = new Set(), said = w => whole ? w.ex : w.en, unit = whole ? 'câu' : 'từ'
+  let done = 0, alive = true, rec = null, stream = null, src = null, busy = false, tries = 0, model = null, mine = null
+  root.innerHTML = `<section class="drill"><div class="bar"><button class="quiet" id="exit">Thoát</button><div class="meter"><span></span></div><span class="count"></span></div><div class="card talking" id="card"></div></section>`
   $('#exit').onclick = onExit
-  const card = $('#card')
+  const card = $('#card'), cap = t => { const m = $('#cap'); if (m) m.textContent = t }
   const key = e => {
     if (e.key === 'Escape') onExit()
     if (e.key === 'ArrowUp') { e.preventDefault(); $('#model')?.click() }
@@ -76,53 +99,97 @@ export function speaking(root, { words, onExit, onAnswer, onEnd }) {
   }
   addEventListener('keydown', key)
   const stopMic = () => { stream?.getTracks().forEach(t => t.stop()); stream = null }
-  const playBuf = (buf, t) => new Promise(r => { hush(); src?.stop(); const s = src = audioCtx().createBufferSource(); s.buffer = buf; s.connect(audioCtx().destination); s.onended = r; s.start(0, t.from, Math.max(.05, t.to - t.from)) })
+  const quiet = () => { hush(); try { src?.stop() } catch {} src = null }
+  const play = ({ buf, t }) => new Promise(r => { quiet(); const s = src = audioCtx().createBufferSource(); s.buffer = buf; s.connect(audioCtx().destination); s.onended = r; s.start(0, t.from, Math.max(.05, t.to - t.from)) })
+  const long = ({ t }) => t.to - t.from
+  function draw() {
+    const span = Math.max(model ? long(model) : 0, mine ? long(mine) : 0, .3)
+    if (model) wave($('#wa'), model.t, ink('--ink'), span)
+    if (mine) wave($('#wb'), mine.t, ink('--red'), span)
+  }
+  const mic = (state, text) => { const b = $('#rec'); b.className = 'mic ' + state; b.setAttribute('aria-label', text); b.disabled = state === 'think'; cap(text) }
 
   function show() {
     const w = queue[0]; if (!w) return onEnd({ total, missed })
-    if (queue[1]) preload(queue[1].en)
+    if (queue[1]) preload(said(queue[1]))
+    tries = 0; model = mine = null; card.classList.remove('marked')
     $('.meter span', root).style.transform = `scaleX(${done / total})`; $('.count', root).textContent = `${done}/${total}`
-    const tip = finalTip(w.ipa)
-    card.innerHTML = `<div class="prompt">${w.img ? `<img class="pic" src="${w.img}" alt="">` : ''}<h1>${esc(w.en)}</h1><p class="ipa">${esc(w.ipa)}</p><p class="mean">${esc(w.vi)}</p>${tip ? `<p class="tip">${esc(tip)}</p>` : ''}</div>
-      <div class="tools"><button id="model"><kbd>↑</kbd> Nghe mẫu</button><button id="rec" class="primary">Bấm rồi đọc</button></div><p class="sub" id="msg" role="status"></p><div id="cmp"></div>`
-    $('#model').onclick = () => { if (!rec) say(w.en) }
-    $('#rec').onclick = () => rec ? rec.stop() : record(w)
-    say(w.en)
+    const tip = whole ? '' : finalTip(w.ipa)
+    card.innerHTML = `<div class="prompt">${w.img ? `<img class="pic" src="${w.img}" alt="">` : ''}${whole ? `<p class="said" id="line" lang="en">${esc(w.ex)}</p>` : `<h1 id="line" lang="en">${esc(w.en)}</h1><p class="ipa">${esc(w.ipa)}</p>`}<p class="mean">${esc(whole ? w.exVi : w.vi)}</p></div>
+      <div id="verdict" role="status">${tip ? `<p class="tip">${esc(tip)}</p>` : ''}</div>
+      <div class="traces"><span>Mẫu</span><canvas id="wa" aria-hidden="true"></canvas><span>Bạn</span><canvas id="wb" aria-hidden="true"></canvas></div>
+      <div class="dock"><button id="model" class="side"><i style="--i:url(/ear.svg)"></i>Nghe mẫu</button><button id="rec" class="mic"><i style="--i:url(/mic.svg)"></i></button><button id="mine" class="side" disabled><i style="--i:url(/play.svg)"></i>Nghe mình</button></div>
+      <p id="cap" role="status"></p><div class="tools" id="after"></div>`
+    mic('', 'Bấm micro rồi đọc')
+    $('#model').onclick = () => { if (!rec) { quiet(); say(said(w)) } }
+    $('#mine').onclick = () => { if (!rec && mine) play(mine) }
+    $('#rec').onclick = () => { if (rec) rec.stop(); else if (!busy) record(w) }
+    say(said(w))
+    sound(said(w)).then(buf => { if (alive && queue[0] === w) { model = { buf, t: trim(buf) }; if (!rec) draw() } }).catch(() => {})
   }
   async function record(w) {
-    const msg = t => { const m = $('#msg'); if (m) m.textContent = t }
-    hush(); src?.stop()
+    quiet(); busy = true
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true } }) }
-    catch (e) { return msg(e.name === 'NotAllowedError' ? 'Trình duyệt đang chặn micro. Hãy cho phép micro ở biểu tượng cạnh thanh địa chỉ rồi thử lại.' : 'Không tìm thấy micro trên máy này.') }
+    catch (e) { return cap(e.name === 'NotAllowedError' ? 'Trình duyệt đang chặn micro. Hãy cho phép micro ở biểu tượng cạnh thanh địa chỉ rồi thử lại.' : 'Không tìm thấy micro trên máy này.') }
+    finally { busy = false }
     if (!alive || queue[0] !== w) return stopMic()
+    // Đường mực đỏ chạy theo giọng đang đọc
+    const lv = [], cv = $('#wb'), red = ink('--red'), base = model ? long(model) : 1
+    const live = v => { if (lv.length || v > .012) lv.push(...Array(6).fill(v)); wave(cv, { lv, from: 0, to: Infinity, max: Math.max(.04, ...lv) }, red, Math.max(base, lv.length / 100)) }
     const parts = []; rec = new MediaRecorder(stream)
-    const limit = setTimeout(() => rec?.stop(), w.en.length > 14 ? 5000 : 3000)
+    const stop = () => { if (rec?.state === 'recording') rec.stop() }, limit = setTimeout(stop, whole ? 25000 : 9000), unwatch = onSilence(stream, stop, { hold: whole ? 1300 : 700, enough: whole && model ? voiced(model.t) * .85 : 0, onLevel: live })
     rec.ondataavailable = e => e.data.size && parts.push(e.data)
     rec.onstop = async () => {
-      clearTimeout(limit); const type = rec.mimeType; rec = null; stopMic()
-      if (!alive || queue[0] !== w) return
-      const b = $('#rec'); b.classList.remove('on'); b.textContent = 'Đọc lại'
+      clearTimeout(limit); unwatch(); const blob = new Blob(parts, { type: rec.mimeType || 'audio/webm' }); rec = null; stopMic(); if (!alive) return
+      busy = true; mic('think', grade ? 'Đang chấm bài…' : 'Đang mở bản ghi…')
       try {
-        const c = audioCtx(), mine = await c.decodeAudioData(await new Blob(parts, { type }).arrayBuffer()), model = await c.decodeAudioData(await (await fetch('/api/tts?t=' + encodeURIComponent(w.en))).arrayBuffer())
-        if (!alive || queue[0] !== w) return
-        const a = trim(model), m = trim(mine)
-        if (m.max < .01) return msg('Chưa nghe thấy tiếng. Hãy đọc to hơn hoặc lại gần micro.')
-        msg('')
-        compare(w, model, a, mine, m)
-      } catch { msg('Không đọc được đoạn ghi âm. Hãy thử lại.') }
+        const buf = await audioCtx().decodeAudioData(await blob.arrayBuffer()), t = trim(buf); if (!alive) return
+        if (t.max < .01) return mic('', 'Chưa nghe thấy tiếng. Đọc to hơn hoặc lại gần micro nhé')
+        mine = { buf, t }; $('#mine').disabled = false; draw()
+        const r = grade ? await api('listen?t=' + encodeURIComponent(said(w)), blob) : null
+        if (!alive) return
+        mic('', 'Bấm micro để đọc lại'); mark(w, r)
+      } catch (e) { if (alive) mic('', e.name === 'EncodingError' ? 'Không đọc được đoạn ghi âm. Hãy thử lại' : e.message) }
+      finally { busy = false }
     }
-    rec.start(); const b = $('#rec'); b.classList.add('on'); b.textContent = 'Đang nghe, bấm để dừng'; msg('')
+    card.classList.remove('marked'); $('.stamp', card)?.remove(); $('#after').innerHTML = $('#verdict').innerHTML = ''; $('#verdict').className = ''; $('#line').textContent = said(w); $('#mine').disabled = true; mine = null
+    rec.start(); mic('on', 'Đang nghe, đọc đi nào')
   }
-  async function compare(w, model, a, mine, m) {
-    const box = $('#cmp'), span = Math.max(a.to - a.from, m.to - m.from, .3), css = getComputedStyle(document.documentElement)
-    box.innerHTML = `<div class="waves"><button id="pa">Mẫu</button><canvas></canvas><button id="pb">Bạn</button><canvas></canvas></div><p class="sub">So phần cuối của hai dải: nếu dải của bạn hụt ở cuối, có thể bạn đã bỏ âm cuối.</p><div class="tools"><button id="no">Chưa giống, để sau</button><button id="yes" class="primary">Giống rồi, từ tiếp</button></div>`
-    const [ca, cb] = $$('canvas', box); wave(ca, a, css.getPropertyValue('--ink'), span); wave(cb, m, css.getPropertyValue('--red'), span)
-    $('#pa').onclick = () => playBuf(model, a); $('#pb').onclick = () => playBuf(mine, m)
-    const next = ok => { src?.stop(); hush(); onAnswer(ok); if (!ok && !missed.includes(w)) missed.push(w); queue.shift(); done++; show() }
-    $('#yes').onclick = () => next(true); $('#no').onclick = () => next(false)
-    box.scrollIntoView({ block: 'nearest' })
-    await playBuf(model, a); if (!alive || !box.isConnected) return; await wait(250); if (box.isConnected && !rec && queue[0] === w && alive) playBuf(mine, m)
+  const next = (w, ok, clean) => { if (rec || busy) return; quiet(); onAnswer(ok); if (!clean && !missed.includes(w)) missed.push(w); queue.shift(); done++; show() }
+  /** Lần đầu thì dời xuống cuối lượt để gặp lại, lần sau mới bỏ qua hẳn. */
+  const skip = w => {
+    if (rec || busy) return
+    if (later.has(w)) return next(w, false, false)
+    quiet(); later.add(w); missed.push(w); queue.push(queue.shift()); show()
   }
-  show()
-  return () => { alive = false; removeEventListener('keydown', key); if (rec?.state === 'recording') rec.stop(); stopMic(); try { src?.stop() } catch {} hush() }
+  const skipText = w => later.has(w) ? 'Bỏ qua' : 'Để sau'
+  /** Chấm như thầy cô chấm vở: đúng thì đóng dấu, sai thì gạch chân bằng bút đỏ. */
+  function mark(w, r) {
+    const v = $('#verdict'), after = $('#after'), pair = async () => { if (model) await play(model); await wait(250); if (alive && !rec && !busy && queue[0] === w && mine && after.firstChild) play(mine) }
+    tries++; card.classList.add('marked')
+    if (!r) {
+      v.innerHTML = '<p>Hai giọng đã giống nhau chưa?</p>'
+      after.innerHTML = `<button id="no">${skipText(w)}</button><button id="nx" class="primary">Giống rồi, ${unit} tiếp</button>`
+      $('#no').onclick = () => skip(w); $('#nx').onclick = () => next(w, true, true)
+      return pair()
+    }
+    const bad = r.words.filter(x => !x.ok).length, heard = whole ? r.heard : r.heard.replace(/[.,!?]+$/, '').toLowerCase(), first = tries === 1 && !later.has(w)
+    v.className = r.ok ? 'good' : 'bad'; blip(r.ok ? 880 : 300, .15, 'triangle', .05)
+    if (whole) { let n = 0; $('#line').innerHTML = r.words.map(x => x.ok ? `<span class="ok">${esc(x.w)}</span>` : `<mark style="--n:${n++}">${esc(x.w)}</mark>`).join(' ') }
+    if (r.ok) {
+      const word = first ? 'Giỏi' : 'Đúng'
+      card.insertAdjacentHTML('beforeend', `<div class="stamp" aria-hidden="true">${word}</div>`)
+      v.innerHTML = `<b>${whole ? 'Đúng cả câu' : 'Đọc đúng rồi'}</b>`
+      after.innerHTML = `<button id="nx" class="primary">${whole ? 'Câu' : 'Từ'} tiếp <kbd>Enter</kbd></button>`
+      $('#nx').onclick = () => next(w, true, first); $('#nx').focus({ preventScroll: true })
+    } else {
+      v.innerHTML = `<b>${!heard ? 'Máy chưa nghe ra lời' : !whole ? 'Chưa đúng, đọc lại nhé' : bad ? `Đúng ${r.words.length - bad} trên ${r.words.length} từ` : 'Đủ từ nhưng đọc thừa'}</b>${heard ? `<p>Máy nghe thành: <span lang="en">${esc(heard)}</span></p>` : ''}`
+      after.innerHTML = `<button id="no">${skipText(w)}</button><button id="nx">Tôi đọc đúng rồi</button>`
+      $('#no').onclick = () => skip(w); $('#nx').onclick = () => next(w, true, true)
+      if (!whole) pair()
+    }
+    after.scrollIntoView({ block: 'nearest' })
+  }
+  show(); addEventListener('resize', draw)
+  return () => { alive = false; removeEventListener('keydown', key); removeEventListener('resize', draw); if (rec?.state === 'recording') rec.stop(); stopMic(); quiet() }
 }
